@@ -104,6 +104,30 @@
   align-self: flex-start;
 }
 
+.form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.honeypot {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.success {
+  font-size: 14px;
+  color: var(--cream);
+}
+
+.error {
+  font-size: 14px;
+  color: var(--red);
+}
+
 @media (max-width: 860px) {
   .grid {
     grid-template-columns: minmax(0, 1fr);
