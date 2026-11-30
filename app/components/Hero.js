@@ -25,7 +25,7 @@ export default function Hero() {
         </div>
       </div>
 
-      <a href="#vision" className={styles.scroll} aria-label="Défiler vers le contenu">
+      <a href="#histoire" className={styles.scroll} aria-label="Défiler vers le contenu">
         <span />
       </a>
     </section>

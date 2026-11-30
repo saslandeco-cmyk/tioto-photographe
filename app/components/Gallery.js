@@ -2,42 +2,12 @@ import Image from "next/image";
 import styles from "./Gallery.module.css";
 
 const SHOTS = [
-  {
-    src: "/images/photographe-mariage-bordeaux.jpg",
-    label: "Saint-Émilion, 33",
-    alt: "Photographe de mariage en Gironde — jeunes mariés sur un pont à Saint-Émilion",
-    tall: true,
-  },
-  {
-    src: "/images/photographe-mariage-landes.jpg",
-    label: "Hossegor, 40",
-    alt: "Photographe de mariage dans les Landes — mariés au coucher du soleil à Hossegor",
-    tall: false,
-  },
-  {
-    src: "/images/photographe-mariage-landes-bordeaux-pays-basque.jpg",
-    label: "Biarritz, 64",
-    alt: "Photographe de mariage au Pays Basque — moment complice des mariés à Biarritz",
-    tall: false,
-  },
-  {
-    src: "/images/photographe-mariage-bordeaux2.jpg",
-    label: "Arcachon, 33",
-    alt: "Photographe de mariage en Gironde — mariée au voile envolé sur le bassin d'Arcachon",
-    tall: false,
-  },
-  {
-    src: "/images/photographe-mariage-landes1.jpg",
-    label: "Mimizan, 40",
-    alt: "Photographe de mariage dans les Landes — mariés complices à Mimizan",
-    tall: true,
-  },
-  {
-    src: "/images/photographe-mariage1.jpg",
-    label: "Espelette, 64",
-    alt: "Photographe de mariage au Pays Basque — soirée entre amies à Espelette",
-    tall: false,
-  },
+  { pos: "20% 25%", label: "Saint-Émilion, 33", tall: true },
+  { pos: "60% 55%", label: "Hossegor, 40", tall: false },
+  { pos: "40% 10%", label: "Biarritz, 64", tall: false },
+  { pos: "80% 60%", label: "Arcachon, 33", tall: false },
+  { pos: "30% 70%", label: "Mimizan, 40", tall: true },
+  { pos: "65% 20%", label: "Espelette, 64", tall: false },
 ];
 
 export default function Gallery() {
@@ -64,10 +34,11 @@ export default function Gallery() {
               className={`${styles.tile} ${s.tall ? styles.tall : ""}`}
             >
               <Image
-                src={s.src}
-                alt={s.alt}
+                src="/images/hero.png"
+                alt={`Mariage photographié à ${s.label}`}
                 fill
                 sizes="(max-width: 800px) 50vw, 320px"
+                style={{ objectPosition: s.pos }}
                 className={styles.img}
               />
               <figcaption>{s.label}</figcaption>

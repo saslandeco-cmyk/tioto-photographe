@@ -110,41 +110,6 @@ export default function Approche() {
         </p>
 
         <h3 className={styles.subtitle}>
-          Photographe de mariage dans les Landes
-        </h3>
-        <p>
-          Pinède, lacs et plages sauvages&nbsp;: les Landes offrent un décor
-          très différent de la Gironde, et tout aussi photogénique. Entre
-          Hossegor, Mimizan et Seignosse, j'aime particulièrement les
-          mariages qui se terminent pieds nus dans le sable, à l'heure où la
-          lumière rase l'océan.
-        </p>
-        <p>
-          Que votre cérémonie se déroule dans une maison landaise au milieu
-          de la forêt, sur une plage ou dans une salle plus classique, mon
-          approche reste la même&nbsp;: capter l'instant tel qu'il se
-          présente, sans artifice. Le déplacement est inclus pour tout
-          mariage photographié dans les Landes.
-        </p>
-
-        <h3 className={styles.subtitle}>
-          Photographe de mariage au Pays Basque
-        </h3>
-        <p>
-          Corniche, océan, montagne et villages à colombages&nbsp;: le Pays
-          Basque permet de photographier la mer et les sommets le même
-          jour. Biarritz, Saint-Jean-de-Luz, Espelette&nbsp;: chaque lieu a
-          sa propre lumière et sa propre ambiance, et c'est ce qui rend
-          chaque reportage différent.
-        </p>
-        <p>
-          Je m'adapte aussi aux traditions et à l'énergie propres aux
-          mariages basques &mdash; du faste de la cérémonie à la fête qui
-          suit. Comme pour la Gironde et les Landes, le déplacement est
-          inclus pour tout mariage photographié au Pays Basque.
-        </p>
-
-        <h3 className={styles.subtitle}>
           Des préparatifs à la soirée&nbsp;: aucun moment ne mérite d'être
           oublié
         </h3>
