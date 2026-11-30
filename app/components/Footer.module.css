@@ -13,14 +13,8 @@
 }
 
 .logo {
-  font-family: var(--font-display);
-  color: var(--cream);
-  font-size: 15px;
-}
-
-.logo em {
-  font-style: normal;
-  color: var(--red);
+  height: 40px;
+  width: auto;
 }
 
 .meta,
