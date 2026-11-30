@@ -1,6 +1,19 @@
 import { Anton, Work_Sans, JetBrains_Mono, Arimo } from "next/font/google";
 import "./globals.css";
 
+import { GoogleAnalytics } from "@next/third-parties/google";
+// ...
+export default function RootLayout({ children }) {
+  return (
+    <html lang="fr">
+      <head>...</head>
+      <body>...</body>
+      <GoogleAnalytics gaId={process.env.NEXT_PUBLIC_GA_ID} />
+    </html>
+  );
+}
+
+
 const anton = Anton({
   weight: "400",
   subsets: ["latin"],
