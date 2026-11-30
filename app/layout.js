@@ -61,25 +61,54 @@ export const metadata = {
   },
 };
 
+const AREA_SERVED = [
+  { "@type": "AdministrativeArea", name: "Gironde" },
+  { "@type": "City", name: "Bordeaux" },
+  { "@type": "AdministrativeArea", name: "Landes" },
+  { "@type": "AdministrativeArea", name: "Pays Basque" },
+];
+
 const LOCAL_BUSINESS_JSON_LD = {
   "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  name: "L'Instant J — Tioto Films",
-  description: DESCRIPTION,
-  url: SITE_URL,
-  email: "contact@tioto.fr",
-  telephone: "+33783873625",
-  areaServed: [
-    { "@type": "AdministrativeArea", name: "Gironde" },
-    { "@type": "City", name: "Bordeaux" },
-    { "@type": "AdministrativeArea", name: "Landes" },
-    { "@type": "AdministrativeArea", name: "Pays Basque" },
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": `${SITE_URL}/#business`,
+      name: "L'Instant J — Tioto Films",
+      description: DESCRIPTION,
+      url: SITE_URL,
+      email: "contact@tioto.fr",
+      telephone: "+33783873625",
+      areaServed: AREA_SERVED,
+      address: {
+        "@type": "PostalAddress",
+        addressRegion: "Nouvelle-Aquitaine",
+        addressCountry: "FR",
+      },
+      founder: { "@id": `${SITE_URL}/#thomas` },
+      makesOffer: { "@id": `${SITE_URL}/#service` },
+    },
+    {
+      "@type": "Person",
+      "@id": `${SITE_URL}/#thomas`,
+      name: "Thomas",
+      jobTitle: "Photographe et vidéaste de mariage",
+      description:
+        "Photographe et vidéaste de mariage, formé au Canada et originaire de la région bordelaise, installé au Pays Basque depuis 2022.",
+      worksFor: { "@id": `${SITE_URL}/#business` },
+      url: SITE_URL,
+    },
+    {
+      "@type": "Service",
+      "@id": `${SITE_URL}/#service`,
+      name: "Photographie et vidéo de mariage",
+      serviceType: "Photographie et vidéo de mariage",
+      description:
+        "Reportage photo et vidéo de mariage, des préparatifs à la soirée, en Gironde (Bordeaux), dans les Landes et au Pays Basque.",
+      provider: { "@id": `${SITE_URL}/#business` },
+      areaServed: AREA_SERVED,
+    },
   ],
-  address: {
-    "@type": "PostalAddress",
-    addressRegion: "Nouvelle-Aquitaine",
-    addressCountry: "FR",
-  },
 };
 
 export default function RootLayout({ children }) {
