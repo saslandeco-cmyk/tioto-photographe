@@ -25,7 +25,7 @@ export default function Match() {
         </ul>
 
         <a href="#contact" className={styles.cta}>
-          Dit moi tout&nbsp;!
+          Dis moi tout&nbsp;!
         </a>
       </div>
     </section>
