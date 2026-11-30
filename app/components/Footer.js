@@ -15,7 +15,7 @@ export default function Footer() {
         <p className={styles.meta}>
           Photographe de mariage &mdash; Gironde, Landes &amp; Pays Basque
         </p>
-        <p className={styles.copy}>© {new Date().getFullYear()} L&rsquo;Instant J. Tous droits réservés.</p>
+        <p className={styles.copy}>© {new Date().getFullYear()} Tioto-photographe-mariage.fr Tous droits réservés.</p>
       </div>
     </footer>
   );
