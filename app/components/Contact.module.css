@@ -119,8 +119,13 @@
 }
 
 .success {
-  font-size: 14px;
+  font-size: 14.5px;
+  line-height: 1.5;
   color: var(--cream);
+  background: rgba(130, 200, 150, 0.12);
+  border: 1px solid rgba(130, 200, 150, 0.45);
+  border-radius: 8px;
+  padding: 14px 16px;
 }
 
 .error {

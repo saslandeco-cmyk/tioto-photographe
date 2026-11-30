@@ -143,7 +143,9 @@ export default function Contact() {
           </button>
 
           {status === "success" && (
-            <p className={styles.success}>Merci, votre demande a bien été envoyée !</p>
+            <p className={styles.success}>
+              Merci, votre demande a bien été envoyée ! Je vais vous contacter rapidement.
+            </p>
           )}
           {status === "error" && <p className={styles.error}>{errorMsg}</p>}
 
