@@ -1,18 +1,8 @@
 import { Anton, Work_Sans, JetBrains_Mono, Arimo } from "next/font/google";
+import { GoogleAnalytics } from "@next/third-parties/google";
 import "./globals.css";
 
-import { GoogleAnalytics } from "@next/third-parties/google";
-// ...
-export default function RootLayout({ children }) {
-  return (
-    <html lang="fr">
-      <head>...</head>
-      <body>...</body>
-      <GoogleAnalytics gaId={process.env.NEXT_PUBLIC_GA_ID} />
-    </html>
-  );
-}
-
+const GA_MEASUREMENT_ID = "G-6WHBVZP38S";
 
 const anton = Anton({
   weight: "400",
@@ -136,6 +126,7 @@ export default function RootLayout({ children }) {
       <body className={`${anton.variable} ${workSans.variable} ${mono.variable} ${arimo.variable}`}>
         {children}
       </body>
+      <GoogleAnalytics gaId={GA_MEASUREMENT_ID} />
     </html>
   );
 }

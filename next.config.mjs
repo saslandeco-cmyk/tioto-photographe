@@ -1,12 +1,13 @@
 // reCAPTCHA v3 charge un script + une iframe depuis ces deux domaines Google ;
-// next/font auto-héberge les polices au build (pas de domaine externe requis).
+// Google Analytics (gtag.js) charge et envoie ses événements via googletagmanager.com
+// et google-analytics.com ; next/font auto-héberge les polices (pas de domaine externe).
 const CSP = [
   "default-src 'self'",
-  "script-src 'self' 'unsafe-inline' https://www.google.com https://www.gstatic.com",
+  "script-src 'self' 'unsafe-inline' https://www.google.com https://www.gstatic.com https://www.googletagmanager.com",
   "style-src 'self' 'unsafe-inline'",
-  "img-src 'self' data:",
+  "img-src 'self' data: https://www.google.com https://www.googletagmanager.com",
   "font-src 'self' data:",
-  "connect-src 'self' https://www.google.com https://www.gstatic.com",
+  "connect-src 'self' https://www.google.com https://www.gstatic.com https://www.googletagmanager.com https://www.google-analytics.com https://*.analytics.google.com",
   "frame-src https://www.google.com",
   "object-src 'none'",
   "base-uri 'self'",
