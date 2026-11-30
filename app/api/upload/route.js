@@ -1,11 +1,9 @@
-import { promises as fs } from "node:fs";
-import path from "node:path";
+import { put } from "@vercel/blob";
 import { createHash, timingSafeEqual } from "node:crypto";
 import { toAvif } from "@/lib/avif.mjs";
 
 export const runtime = "nodejs";
 
-const UPLOAD_DIR = path.join(process.cwd(), "uploads");
 const MAX_BYTES = 15 * 1024 * 1024; // 15 Mo avant conversion
 const ALLOWED_TYPES = ["image/jpeg", "image/png", "image/webp", "image/tiff"];
 
@@ -60,8 +58,6 @@ export async function POST(request) {
     return json({ error: 'Aucun fichier reçu (champ "file").' }, 400);
   }
 
-  await fs.mkdir(UPLOAD_DIR, { recursive: true });
-
   const results = [];
   for (const file of files) {
     if (!ALLOWED_TYPES.includes(file.type)) {
@@ -79,11 +75,16 @@ export async function POST(request) {
       // Le hash du contenu rend le nom unique et permet un cache immuable.
       const hash = createHash("sha1").update(output).digest("hex").slice(0, 8);
       const filename = `${slugify(file.name)}-${hash}.avif`;
-      await fs.writeFile(path.join(UPLOAD_DIR, filename), output);
+      const blob = await put(filename, output, {
+        access: "public",
+        contentType: "image/avif",
+        addRandomSuffix: false,
+        cacheControlMaxAge: 31536000,
+      });
 
       results.push({
         name: file.name,
-        url: `/api/images/${filename}`,
+        url: blob.url,
         bytesBefore: file.size,
         bytesAfter: output.length,
       });
