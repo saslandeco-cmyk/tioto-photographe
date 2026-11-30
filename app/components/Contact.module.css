@@ -128,6 +128,17 @@
   color: var(--red);
 }
 
+.recaptchaNotice {
+  font-size: 11px;
+  line-height: 1.5;
+  color: rgba(250, 245, 236, 0.45);
+}
+
+.recaptchaNotice a {
+  color: inherit;
+  text-decoration: underline;
+}
+
 @media (max-width: 860px) {
   .grid {
     grid-template-columns: minmax(0, 1fr);

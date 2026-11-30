@@ -1,22 +1,29 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import Script from "next/script";
 import styles from "./Contact.module.css";
 
-const TURNSTILE_SITE_KEY = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY;
+const RECAPTCHA_SITE_KEY = process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY;
+
+function getRecaptchaToken() {
+  return new Promise((resolve, reject) => {
+    if (!RECAPTCHA_SITE_KEY || !window.grecaptcha) {
+      resolve("");
+      return;
+    }
+    window.grecaptcha.ready(() => {
+      window.grecaptcha
+        .execute(RECAPTCHA_SITE_KEY, { action: "contact" })
+        .then(resolve)
+        .catch(reject);
+    });
+  });
+}
 
 export default function Contact() {
   const [status, setStatus] = useState("idle"); // idle | sending | success | error
   const [errorMsg, setErrorMsg] = useState("");
-  const [turnstileToken, setTurnstileToken] = useState("");
-
-  useEffect(() => {
-    window.onTurnstileVerified = (token) => setTurnstileToken(token);
-    return () => {
-      delete window.onTurnstileVerified;
-    };
-  }, []);
 
   async function handleSubmit(event) {
     event.preventDefault();
@@ -24,13 +31,23 @@ export default function Contact() {
     setErrorMsg("");
 
     const form = event.currentTarget;
+
+    let recaptchaToken = "";
+    try {
+      recaptchaToken = await getRecaptchaToken();
+    } catch {
+      setStatus("error");
+      setErrorMsg("Vérification anti-robot indisponible. Réessayez.");
+      return;
+    }
+
     const payload = {
       names: form.names.value,
       date: form.date.value,
       place: form.place.value,
       message: form.message.value,
       website: form.website.value, // honeypot
-      turnstileToken,
+      recaptchaToken,
     };
 
     try {
@@ -49,8 +66,6 @@ export default function Contact() {
 
       setStatus("success");
       form.reset();
-      setTurnstileToken("");
-      if (window.turnstile) window.turnstile.reset();
     } catch {
       setStatus("error");
       setErrorMsg("Impossible d'envoyer la demande. Vérifiez votre connexion.");
@@ -116,19 +131,11 @@ export default function Contact() {
             className={styles.honeypot}
           />
 
-          {TURNSTILE_SITE_KEY && (
-            <>
-              <Script
-                src="https://challenges.cloudflare.com/turnstile/v0/api.js"
-                async
-                defer
-              />
-              <div
-                className="cf-turnstile"
-                data-sitekey={TURNSTILE_SITE_KEY}
-                data-callback="onTurnstileVerified"
-              />
-            </>
+          {RECAPTCHA_SITE_KEY && (
+            <Script
+              src={`https://www.google.com/recaptcha/api.js?render=${RECAPTCHA_SITE_KEY}`}
+              strategy="afterInteractive"
+            />
           )}
 
           <button type="submit" className="btn btn-red" disabled={status === "sending"}>
@@ -139,6 +146,18 @@ export default function Contact() {
             <p className={styles.success}>Merci, votre demande a bien été envoyée !</p>
           )}
           {status === "error" && <p className={styles.error}>{errorMsg}</p>}
+
+          <p className={styles.recaptchaNotice}>
+            Ce site est protégé par reCAPTCHA et les{" "}
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noreferrer">
+              règles de confidentialité
+            </a>{" "}
+            et{" "}
+            <a href="https://policies.google.com/terms" target="_blank" rel="noreferrer">
+              conditions d&rsquo;utilisation
+            </a>{" "}
+            de Google s&rsquo;appliquent.
+          </p>
         </form>
       </div>
     </section>

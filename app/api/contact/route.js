@@ -5,7 +5,7 @@ export const runtime = "nodejs";
 const MAX_LEN = { names: 120, place: 200, message: 4000 };
 
 // Anti-spam best-effort par IP : une fenêtre glissante en mémoire.
-// Suffisant en complément du honeypot + Turnstile ; pas une garantie
+// Suffisant en complément du honeypot + reCAPTCHA ; pas une garantie
 // multi-instance (Vercel peut router vers plusieurs instances).
 const WINDOW_MS = 10 * 60 * 1000;
 const MAX_PER_WINDOW = 5;
@@ -24,18 +24,20 @@ function json(body, status = 200) {
   return Response.json(body, { status });
 }
 
-async function verifyTurnstile(token, ip) {
-  const secret = process.env.TURNSTILE_SECRET_KEY;
+const RECAPTCHA_MIN_SCORE = 0.5;
+
+async function verifyRecaptcha(token, ip) {
+  const secret = process.env.RECAPTCHA_SECRET_KEY;
   if (!secret) return process.env.NODE_ENV !== "production";
   if (!token) return false;
 
-  const res = await fetch("https://challenges.cloudflare.com/turnstile/v0/siteverify", {
+  const res = await fetch("https://www.google.com/recaptcha/api/siteverify", {
     method: "POST",
     headers: { "Content-Type": "application/x-www-form-urlencoded" },
     body: new URLSearchParams({ secret, response: token, remoteip: ip ?? "" }),
   });
   const data = await res.json();
-  return data.success === true;
+  return data.success === true && data.action === "contact" && data.score >= RECAPTCHA_MIN_SCORE;
 }
 
 export async function POST(request) {
@@ -52,14 +54,14 @@ export async function POST(request) {
     return json({ error: "Requête invalide." }, 400);
   }
 
-  const { names, date, place, message, website, turnstileToken } = body ?? {};
+  const { names, date, place, message, website, recaptchaToken } = body ?? {};
 
   // Honeypot : champ invisible pour les humains, rempli par la plupart des bots.
   if (typeof website === "string" && website.trim() !== "") {
     return json({ ok: true }); // réponse neutre, on ne traite rien
   }
 
-  if (!(await verifyTurnstile(turnstileToken, ip))) {
+  if (!(await verifyRecaptcha(recaptchaToken, ip))) {
     return json({ error: "Vérification anti-robot échouée." }, 403);
   }
 
