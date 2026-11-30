@@ -73,9 +73,9 @@ export async function POST(request) {
   }
 
   const apiKey = process.env.RESEND_API_KEY;
-  const to = process.env.CONTACT_TO_EMAIL;
+  const to = process.env.CONTACT_TO_EMAIL?.split(",").map((s) => s.trim()).filter(Boolean);
   const from = process.env.CONTACT_FROM_EMAIL;
-  if (!apiKey || !to || !from) {
+  if (!apiKey || !to?.length || !from) {
     return json({ error: "Service d'envoi non configuré." }, 503);
   }
 
