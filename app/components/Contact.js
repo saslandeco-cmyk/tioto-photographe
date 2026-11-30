@@ -5,13 +5,40 @@ import Script from "next/script";
 import styles from "./Contact.module.css";
 
 const RECAPTCHA_SITE_KEY = process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY;
+const RECAPTCHA_SRC = `https://www.google.com/recaptcha/api.js?render=${RECAPTCHA_SITE_KEY}`;
 
-function getRecaptchaToken() {
-  return new Promise((resolve, reject) => {
-    if (!RECAPTCHA_SITE_KEY || !window.grecaptcha) {
-      resolve("");
+let recaptchaLoadPromise = null;
+
+// Charge le script reCAPTCHA à la demande (il est normalement déjà en cours
+// de chargement en arrière-plan via <Script strategy="lazyOnload">) : si
+// l'utilisateur soumet le formulaire avant que ce chargement différé soit
+// terminé, on l'injecte immédiatement pour ne jamais bloquer l'envoi.
+function loadRecaptchaScript() {
+  if (window.grecaptcha) return Promise.resolve();
+  if (recaptchaLoadPromise) return recaptchaLoadPromise;
+
+  recaptchaLoadPromise = new Promise((resolve, reject) => {
+    const existing = document.querySelector(`script[src="${RECAPTCHA_SRC}"]`);
+    if (existing) {
+      existing.addEventListener("load", resolve);
+      existing.addEventListener("error", reject);
       return;
     }
+    const script = document.createElement("script");
+    script.src = RECAPTCHA_SRC;
+    script.async = true;
+    script.onload = resolve;
+    script.onerror = reject;
+    document.head.appendChild(script);
+  });
+  return recaptchaLoadPromise;
+}
+
+async function getRecaptchaToken() {
+  if (!RECAPTCHA_SITE_KEY) return "";
+  await loadRecaptchaScript();
+
+  return new Promise((resolve, reject) => {
     window.grecaptcha.ready(() => {
       window.grecaptcha
         .execute(RECAPTCHA_SITE_KEY, { action: "contact" })
@@ -131,12 +158,11 @@ export default function Contact() {
             className={styles.honeypot}
           />
 
-          {RECAPTCHA_SITE_KEY && (
-            <Script
-              src={`https://www.google.com/recaptcha/api.js?render=${RECAPTCHA_SITE_KEY}`}
-              strategy="afterInteractive"
-            />
-          )}
+          {/* lazyOnload : le script Google n'est chargé qu'une fois la page
+              posée (idle), pour ne pas concurrencer le premier rendu sur
+              mobile. getRecaptchaToken() l'injecte immédiatement à la place
+              si l'utilisateur soumet avant la fin de ce chargement différé. */}
+          {RECAPTCHA_SITE_KEY && <Script src={RECAPTCHA_SRC} strategy="lazyOnload" />}
 
           <button type="submit" className="btn btn-red" disabled={status === "sending"}>
             {status === "sending" ? "Envoi..." : "Envoyer la demande"}
