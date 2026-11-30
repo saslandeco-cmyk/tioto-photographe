@@ -1,5 +1,5 @@
 import { Anton, Work_Sans, JetBrains_Mono, Arimo } from "next/font/google";
-import { GoogleAnalytics } from "@next/third-parties/google";
+import CookieConsent from "./components/CookieConsent";
 import "./globals.css";
 
 const GA_MEASUREMENT_ID = "G-6WHBVZP38S";
@@ -126,7 +126,7 @@ export default function RootLayout({ children }) {
       <body className={`${anton.variable} ${workSans.variable} ${mono.variable} ${arimo.variable}`}>
         {children}
       </body>
-      <GoogleAnalytics gaId={GA_MEASUREMENT_ID} />
+      <CookieConsent gaId={GA_MEASUREMENT_ID} />
     </html>
   );
 }

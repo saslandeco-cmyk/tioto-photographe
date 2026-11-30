@@ -1,3 +1,5 @@
+"use client";
+
 import Image from "next/image";
 import styles from "./Footer.module.css";
 
@@ -16,6 +18,13 @@ export default function Footer() {
           Photographe de mariage &mdash; Gironde, Landes &amp; Pays Basque
         </p>
         <p className={styles.copy}>© {new Date().getFullYear()} Tioto-photographe-mariage.fr Tous droits réservés.</p>
+        <button
+          type="button"
+          className={styles.cookieLink}
+          onClick={() => window.dispatchEvent(new Event("open-cookie-settings"))}
+        >
+          Gérer les cookies
+        </button>
       </div>
     </footer>
   );

@@ -24,3 +24,19 @@
   font-size: 12.5px;
   color: rgba(250, 245, 236, 0.5);
 }
+
+.cookieLink {
+  margin: 0;
+  padding: 0;
+  border: none;
+  background: none;
+  font-family: var(--font-arimo);
+  font-size: 12.5px;
+  color: rgba(250, 245, 236, 0.5);
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.cookieLink:hover {
+  color: var(--cream);
+}
