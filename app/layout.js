@@ -30,7 +30,7 @@ const SITE_URL = "https://tioto-photographe-mariage.fr";
 const TITLE = "Photographe mariage Bordeaux, Gironde, Landes & Pays Basque | L'Instant J";
 const DESCRIPTION =
   "Photographe de mariage en Gironde (Bordeaux), dans les Landes et au Pays Basque. Des photos naturelles, spontanées et pleines d'émotions. Découvrez mon univers !";
-const OG_IMAGE = "/images/photographe-mariage-bordeaux.jpg";
+const OG_IMAGE = "/images/photographe-mariage-bordeaux.webp";
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),
