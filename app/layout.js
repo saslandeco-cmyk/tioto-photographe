@@ -18,12 +18,17 @@ const mono = JetBrains_Mono({
   subsets: ["latin"],
   variable: "--font-mono",
   display: "swap",
+  // Jamais utilisée au-dessus de la ligne de flottaison : pas de préchargement
+  // prioritaire, pour ne pas concurrencer les polices réellement critiques
+  // au premier rendu sur mobile.
+  preload: false,
 });
 
 const arimo = Arimo({
   subsets: ["latin"],
   variable: "--font-arimo",
   display: "swap",
+  preload: false,
 });
 
 const SITE_URL = "https://tioto-photographe-mariage.fr";
