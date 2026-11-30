@@ -31,14 +31,13 @@ app/
   layout.js          # polices + métadonnées
   globals.css         # tokens de design (couleurs, typo)
   page.js             # assemble toutes les sections
+  robots.js            # robots.txt
+  sitemap.js           # sitemap.xml
   components/
-    Header.js          # navigation fixe + menu mobile
     Hero.js             # section hero (photo + titre + accroche)
-    About.js            # présentation de la photographe
     Itinerary.js         # signature: itinéraire Gironde → Landes → Pays Basque
-    Services.js         # 3 formules (élopement / journée / destination)
     Gallery.js           # mosaïque photo
-    Testimonials.js      # avis clients
+    Approche.js          # texte long SEO (Bordeaux/Gironde/Landes/Pays Basque)
     Contact.js            # formulaire + coordonnées
     Footer.js
 public/
