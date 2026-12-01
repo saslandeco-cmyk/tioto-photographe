@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, Fragment } from "react";
 import styles from "./Approche.module.css";
 
 const DEFAULT_INTRO_1 =
@@ -30,6 +30,46 @@ const DEFAULT_INTRO_7 =
 const DEFAULT_INTRO_8 =
   "Pas besoin de savoir poser, de sourire à la demande ou de regarder constamment l'objectif. L'essentiel est de vivre votre mariage. Je m'occupe de conserver les souvenirs.";
 
+const DEFAULT_JOURNEY_INTRO = ["Une journée de mariage passe à une vitesse incroyable. On prépare cet événement pendant des mois, parfois même des années, et pourtant, lorsque le jour arrive, tout semble défiler en quelques heures.","C'est pourquoi j'accorde une attention particulière à l'ensemble du reportage."];
+
+const DEFAULT_JOURNEY_SECTIONS = [
+  {
+    "title": "Les préparatifs",
+    "paragraphs": [
+      "C'est souvent à ce moment que les premières émotions apparaissent. Les derniers ajustements de la robe, le costume du marié, les proches qui s'activent, les petits conseils de dernière minute et parfois quelques larmes difficiles à retenir.",
+      "Ces instants racontent le début de votre journée et méritent de faire partie de votre histoire."
+    ]
+  },
+  {
+    "title": "La cérémonie",
+    "paragraphs": [
+      "Qu'elle soit civile, religieuse ou laïque, la cérémonie concentre une multitude d'émotions. Les regards échangés, les sourires, les discours, les alliances et bien sûr le fameux premier baiser.",
+      "Je veille à immortaliser ces moments avec discrétion, sans perturber le déroulement de votre engagement."
+    ]
+  },
+  {
+    "title": "Le cocktail et les retrouvailles",
+    "paragraphs": [
+      "C'est le moment où les invités se retrouvent, où les discussions s'animent et où les sourires se multiplient. Les enfants jouent, les amis plaisantent et les familles profitent enfin de se retrouver.",
+      "J'aime particulièrement ces moments spontanés, car ils donnent beaucoup de vie à un reportage de mariage."
+    ]
+  },
+  {
+    "title": "Les photos de couple et de groupe",
+    "paragraphs": [
+      "Il est toujours agréable de conserver quelques belles photos avec les personnes qui comptent le plus pour vous. Nous pouvons également prendre un petit moment à deux pour réaliser des portraits de couple dans un cadre qui vous plaît.",
+      "L'idée est de garder un moment agréable, sans vous éloigner trop longtemps de vos invités."
+    ]
+  },
+  {
+    "title": "La soirée et la fête",
+    "paragraphs": [
+      "Et puis arrive le moment que j'apprécie particulièrement : la fiesta !",
+      "Les invités se lâchent, les témoins prennent possession de la piste, les danses s'enchaînent et les situations improbables ne manquent pas. C'est aussi là que se créent certains des souvenirs les plus mémorables.",
+      "Un bon reportage de mariage doit aussi savoir raconter cette ambiance."
+    ]
+  }
+];
 export default function Approche({
   titleLine1 = "Photographe de mariage en Gironde :",
   titleLine2 = "des photos naturelles et authentiques pour raconter votre histoire",
@@ -52,6 +92,8 @@ export default function Approche({
   intro15 = "Que votre mariage se déroule à Bordeaux, dans le Médoc, du côté de Saint-Émilion, sur le Bassin d'Arcachon ou ailleurs en Gironde, j'aime découvrir votre lieu de réception et imaginer avec vous comment en tirer le meilleur.",
   intro16 = "",
   subtitle3 = "Des préparatifs à la soirée : aucun moment ne mérite d'être oublié",
+  journeyIntro = DEFAULT_JOURNEY_INTRO,
+  journeySections = DEFAULT_JOURNEY_SECTIONS,
 }) {
   const [expanded, setExpanded] = useState(false);
 
@@ -89,58 +131,18 @@ export default function Approche({
         {intro16 && <p>{intro16}</p>}
 
         <h3 className={styles.subtitle}>{subtitle3}</h3>
-        <p>
-          Une journée de mariage passe à une vitesse incroyable. On prépare
-          cet événement pendant des mois, parfois même des années, et
-          pourtant, lorsque le jour arrive, tout semble défiler en quelques
-          heures.
-        </p>
-        <p>C'est pourquoi j'accorde une attention particulière à l'ensemble du reportage.</p>
+        {journeyIntro.map((p, i) => (
+          <p key={`journey-intro-${i}`}>{p}</p>
+        ))}
 
-        <h4 className={styles.miniTitle}>Les préparatifs</h4>
-        <p>
-          C'est souvent à ce moment que les premières émotions apparaissent.
-          Les derniers ajustements de la robe, le costume du marié, les
-          proches qui s'activent, les petits conseils de dernière minute et
-          parfois quelques larmes difficiles à retenir.
-        </p>
-        <p>Ces instants racontent le début de votre journée et méritent de faire partie de votre histoire.</p>
-
-        <h4 className={styles.miniTitle}>La cérémonie</h4>
-        <p>
-          Qu'elle soit civile, religieuse ou laïque, la cérémonie concentre
-          une multitude d'émotions. Les regards échangés, les sourires, les
-          discours, les alliances et bien sûr le fameux premier baiser.
-        </p>
-        <p>Je veille à immortaliser ces moments avec discrétion, sans perturber le déroulement de votre engagement.</p>
-
-        <h4 className={styles.miniTitle}>Le cocktail et les retrouvailles</h4>
-        <p>
-          C'est le moment où les invités se retrouvent, où les discussions
-          s'animent et où les sourires se multiplient. Les enfants jouent,
-          les amis plaisantent et les familles profitent enfin de se
-          retrouver.
-        </p>
-        <p>J'aime particulièrement ces moments spontanés, car ils donnent beaucoup de vie à un reportage de mariage.</p>
-
-        <h4 className={styles.miniTitle}>Les photos de couple et de groupe</h4>
-        <p>
-          Il est toujours agréable de conserver quelques belles photos avec
-          les personnes qui comptent le plus pour vous. Nous pouvons
-          également prendre un petit moment à deux pour réaliser des
-          portraits de couple dans un cadre qui vous plaît.
-        </p>
-        <p>L'idée est de garder un moment agréable, sans vous éloigner trop longtemps de vos invités.</p>
-
-        <h4 className={styles.miniTitle}>La soirée et la fête</h4>
-        <p>Et puis arrive le moment que j'apprécie particulièrement&nbsp;: la fiesta&nbsp;!</p>
-        <p>
-          Les invités se lâchent, les témoins prennent possession de la
-          piste, les danses s'enchaînent et les situations improbables ne
-          manquent pas. C'est aussi là que se créent certains des souvenirs
-          les plus mémorables.
-        </p>
-        <p>Un bon reportage de mariage doit aussi savoir raconter cette ambiance.</p>
+        {journeySections.map((section) => (
+          <Fragment key={section.title}>
+            <h4 className={styles.miniTitle}>{section.title}</h4>
+            {section.paragraphs.map((p, j) => (
+              <p key={j}>{p}</p>
+            ))}
+          </Fragment>
+        ))}
 
         <h3 className={styles.subtitle}>
           Photographie et vidéo de mariage&nbsp;: deux regards complémentaires
