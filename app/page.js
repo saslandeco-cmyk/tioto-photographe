@@ -3,7 +3,6 @@ import Vision from "./components/Vision";
 import Match from "./components/Match";
 import WhyPhotographer from "./components/WhyPhotographer";
 import PhotoBanner from "./components/PhotoBanner";
-import Gallery from "./components/Gallery";
 import Faq from "./components/Faq";
 import Tioto from "./components/Tioto";
 import Pricing from "./components/Pricing";
@@ -22,7 +21,6 @@ export default function Home() {
         <Match />
         <WhyPhotographer />
         <PhotoBanner />
-        <Gallery />
         <Faq />
         <Tioto />
         <Pricing />
