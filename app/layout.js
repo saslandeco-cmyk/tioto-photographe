@@ -51,7 +51,7 @@ export const metadata = {
     title: TITLE,
     description: DESCRIPTION,
     url: SITE_URL,
-    siteName: "L'Instant J",
+    siteName: "Tioto Films",
     locale: "fr_FR",
     type: "website",
     images: [{ url: OG_IMAGE, width: 1600, height: 1066 }],
