@@ -3,9 +3,21 @@
 import { useState } from "react";
 import styles from "./Approche.module.css";
 
+const DEFAULT_INTRO_1 =
+  "Il y a des journées que l'on aimerait pouvoir revivre encore et encore. Un regard échangé pendant la cérémonie, les larmes de joie d'un parent, les éclats de rire des témoins, une étreinte inattendue ou encore cette ambiance incroyable qui s'installe lorsque la soirée commence… Un mariage est fait de centaines de petits instants qui, mis bout à bout, racontent une grande histoire : la vôtre.";
+
+const DEFAULT_INTRO_2 =
+  "C'est justement ce que j'aime dans mon métier de photographe de mariage. Bien au-delà de réaliser de belles images, mon envie est de vous permettre de retrouver, à travers chaque photographie, les émotions et l'atmosphère de cette journée si particulière.";
+
+const DEFAULT_INTRO_3 =
+  "Si vous recherchez un photographe de mariage en Gironde ou un professionnel pour réaliser vos photos de mariage à Bordeaux, je vous invite à découvrir mon approche : un reportage vivant, spontané et authentique, où les émotions ont toujours leur place.";
+
 export default function Approche({
   titleLine1 = "Photographe de mariage en Gironde :",
   titleLine2 = "des photos naturelles et authentiques pour raconter votre histoire",
+  intro1 = DEFAULT_INTRO_1,
+  intro2 = DEFAULT_INTRO_2,
+  intro3 = DEFAULT_INTRO_3,
 }) {
   const [expanded, setExpanded] = useState(false);
 
@@ -18,30 +30,12 @@ export default function Approche({
           {titleLine2}
         </h2>
 
-        <p>
-          Il y a des journées que l'on aimerait pouvoir revivre encore et
-          encore. Un regard échangé pendant la cérémonie, les larmes de joie
-          d'un parent, les éclats de rire des témoins, une étreinte
-          inattendue ou encore cette ambiance incroyable qui s'installe
-          lorsque la soirée commence… Un mariage est fait de centaines de
-          petits instants qui, mis bout à bout, racontent une grande
-          histoire&nbsp;: la vôtre.
-        </p>
-        <p>
-          C'est justement ce que j'aime dans mon métier de photographe de
-          mariage. Bien au-delà de réaliser de belles images, mon envie est
-          de vous permettre de retrouver, à travers chaque photographie, les
-          émotions et l'atmosphère de cette journée si particulière.
-        </p>
+        <p>{intro1}</p>
+        <p>{intro2}</p>
         <div
           className={`${styles.collapsible} ${expanded ? styles.expanded : ""}`}
         >
-          <p>
-            Si vous recherchez un photographe de mariage en Gironde ou un
-            professionnel pour réaliser vos photos de mariage à Bordeaux, je
-            vous invite à découvrir mon approche&nbsp;: un reportage vivant,
-            spontané et authentique, où les émotions ont toujours leur place.
-          </p>
+          <p>{intro3}</p>
 
           <h3 className={styles.subtitle}>
           Photographe de mariage en Gironde&nbsp;: raconter votre journée

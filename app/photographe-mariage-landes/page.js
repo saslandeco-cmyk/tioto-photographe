@@ -81,6 +81,9 @@ export default function PhotographeMariageLandes() {
         <Approche
           titleLine1={"Photographe de mariage dans les Landes :"}
           titleLine2="des souvenirs authentiques pour revivre chaque émotion"
+          intro1={"Il y a des journées qui restent gravées dans une vie. Un sourire échangé au moment de se dire oui, une larme discrète pendant les vœux, les embrassades des proches, les rires autour d'un verre ou encore cette énergie communicative qui envahit la piste de danse en fin de soirée… Un mariage est une succession d'instants précieux qui forment ensemble le récit d'une journée unique : la vôtre."}
+          intro2={"C'est cette richesse humaine qui me passionne dans mon métier de photographe de mariage. Mon rôle ne consiste pas simplement à produire de jolies images, mais à raconter votre histoire avec sincérité, en conservant les petits détails, les émotions et tous ces moments que vous n'aurez peut-être même pas remarqués sur le moment."}
+          intro3={"Si vous recherchez un photographe de mariage dans les Landes, je vous propose une approche naturelle et spontanée de la photographie. Mon objectif est de réaliser un reportage qui vous ressemble, sans artifices inutiles, pour vous permettre de retrouver intacte l'atmosphère de votre mariage lorsque vous regarderez vos photos."}
         />
         <Contact />
       </main>
