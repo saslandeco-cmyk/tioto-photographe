@@ -12,7 +12,7 @@ import Footer from "../components/Footer";
 
 const SITE_URL = "https://tioto-photographe-mariage.fr";
 const PAGE_PATH = "/photographe-mariage-landes";
-const TITLE = "Photographe mariage Landes | Tioto Photographe";
+const TITLE = "Photographe mariage Landes | Tioto Films";
 const DESCRIPTION =
   "Photographe de mariage dans les Landes, je capture vos émotions avec des photos naturelles et spontanées. Découvrez mon approche et mes prestations.";
 const OG_IMAGE = "/images/photographe-mariage-bordeaux.webp";
