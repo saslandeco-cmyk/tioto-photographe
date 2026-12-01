@@ -44,6 +44,13 @@ export default function Approche({
   intro8 = DEFAULT_INTRO_8,
   intro9 = "",
   subtitle2 = "Des photos de mariage à Bordeaux pleines de vie et d'émotions",
+  intro10 = "Bordeaux et la Gironde offrent un cadre exceptionnel pour célébrer un mariage. Entre les belles demeures de caractère, les propriétés viticoles, les paysages du vignoble bordelais, les lieux de réception au bord de l'eau et les domaines entourés de nature, les possibilités sont nombreuses.",
+  intro11 = "Réaliser des photos de mariage à Bordeaux, c'est aussi profiter de cette diversité pour créer des images qui vous ressemblent.",
+  intro12 = "J'aime particulièrement travailler avec la lumière naturelle et profiter de l'environnement dans lequel vous avez choisi de vous marier. Un jardin, une terrasse, une allée arborée ou un paysage viticole peuvent devenir de magnifiques décors pour quelques photographies de couple.",
+  intro13 = "Mais le plus important ne se trouve pas forcément dans le décor.",
+  intro14 = "Ce sont vos expressions, votre complicité et les personnes qui vous entourent qui donnent toute leur valeur aux images. Une photographie réussie n'est pas uniquement une belle composition : c'est avant tout un souvenir qui vous touche lorsque vous le regardez.",
+  intro15 = "Que votre mariage se déroule à Bordeaux, dans le Médoc, du côté de Saint-Émilion, sur le Bassin d'Arcachon ou ailleurs en Gironde, j'aime découvrir votre lieu de réception et imaginer avec vous comment en tirer le meilleur.",
+  intro16 = "",
 }) {
   const [expanded, setExpanded] = useState(false);
 
@@ -72,38 +79,13 @@ export default function Approche({
         {intro9 && <p>{intro9}</p>}
 
         <h3 className={styles.subtitle}>{subtitle2}</h3>
-        <p>
-          Bordeaux et la Gironde offrent un cadre exceptionnel pour célébrer
-          un mariage. Entre les belles demeures de caractère, les propriétés
-          viticoles, les paysages du vignoble bordelais, les lieux de
-          réception au bord de l'eau et les domaines entourés de nature, les
-          possibilités sont nombreuses.
-        </p>
-        <p>
-          Réaliser des photos de mariage à Bordeaux, c'est aussi profiter de
-          cette diversité pour créer des images qui vous ressemblent.
-        </p>
-        <p>
-          J'aime particulièrement travailler avec la lumière naturelle et
-          profiter de l'environnement dans lequel vous avez choisi de vous
-          marier. Un jardin, une terrasse, une allée arborée ou un paysage
-          viticole peuvent devenir de magnifiques décors pour quelques
-          photographies de couple.
-        </p>
-        <p>Mais le plus important ne se trouve pas forcément dans le décor.</p>
-        <p>
-          Ce sont vos expressions, votre complicité et les personnes qui vous
-          entourent qui donnent toute leur valeur aux images. Une
-          photographie réussie n'est pas uniquement une belle composition :
-          c'est avant tout un souvenir qui vous touche lorsque vous le
-          regardez.
-        </p>
-        <p>
-          Que votre mariage se déroule à Bordeaux, dans le Médoc, du côté de
-          Saint-Émilion, sur le Bassin d'Arcachon ou ailleurs en Gironde,
-          j'aime découvrir votre lieu de réception et imaginer avec vous
-          comment en tirer le meilleur.
-        </p>
+        <p>{intro10}</p>
+        <p>{intro11}</p>
+        <p>{intro12}</p>
+        <p>{intro13}</p>
+        <p>{intro14}</p>
+        <p>{intro15}</p>
+        {intro16 && <p>{intro16}</p>}
 
         <h3 className={styles.subtitle}>
           Des préparatifs à la soirée&nbsp;: aucun moment ne mérite d'être

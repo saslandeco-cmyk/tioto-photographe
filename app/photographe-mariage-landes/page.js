@@ -92,6 +92,13 @@ export default function PhotographeMariageLandes() {
           intro8={"En revanche, je ne souhaite pas transformer votre mariage en une longue séance photo. Vous n'avez pas besoin de connaître les bonnes poses ni de jouer un rôle devant l'objectif."}
           intro9={"Restez simplement vous-mêmes, profitez de vos invités et vivez pleinement cette journée. Je suis là pour en conserver les plus beaux souvenirs."}
           subtitle2="Des photos de mariage dans les Landes entre nature, authenticité et élégance"
+          intro10={"Les Landes possèdent une identité particulière qui se prête merveilleusement à la photographie de mariage. Entre les grandes forêts de pins, les paysages vallonnés de la Chalosse, les villages de caractère, les domaines de réception et les horizons du littoral atlantique, le département propose une multitude de décors."}
+          intro11={"Réaliser des photos de mariage dans les Landes, c'est avoir la possibilité de jouer avec des ambiances très différentes, tout en profitant d'un environnement naturel exceptionnel."}
+          intro12={"J'apprécie particulièrement les mariages organisés dans des lieux qui possèdent une véritable personnalité. Une ancienne bâtisse rénovée, un domaine entouré de verdure, une terrasse ouverte sur la campagne ou un espace de réception au milieu des pins peuvent offrir de magnifiques possibilités photographiques."}
+          intro13={"La lumière naturelle occupe également une place importante dans mon travail. Elle permet de créer des images douces, lumineuses et vivantes, tout en conservant l'atmosphère réelle de votre journée."}
+          intro14={"Je peux ainsi vous accompagner pour votre mariage à Dax, Mont-de-Marsan, Saint-Paul-lès-Dax, Hossegor, Capbreton, Biscarrosse, Mimizan ou encore dans les villages de l'intérieur des Landes."}
+          intro15="Mais finalement, le plus beau décor reste celui que vous créez ensemble."
+          intro16={"Vos regards, les gestes tendres, les sourires échangés avec vos proches et les émotions partagées donnent toute leur force aux photographies. Ce sont ces détails qui feront que vos images auront une valeur particulière, bien au-delà de leur simple esthétique."}
         />
         <Contact />
       </main>
