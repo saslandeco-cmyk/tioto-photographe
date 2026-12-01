@@ -43,6 +43,7 @@ export default function Approche({
   intro7 = DEFAULT_INTRO_7,
   intro8 = DEFAULT_INTRO_8,
   intro9 = "",
+  subtitle2 = "Des photos de mariage à Bordeaux pleines de vie et d'émotions",
 }) {
   const [expanded, setExpanded] = useState(false);
 
@@ -70,9 +71,7 @@ export default function Approche({
         <p>{intro8}</p>
         {intro9 && <p>{intro9}</p>}
 
-        <h3 className={styles.subtitle}>
-          Des photos de mariage à Bordeaux pleines de vie et d'émotions
-        </h3>
+        <h3 className={styles.subtitle}>{subtitle2}</h3>
         <p>
           Bordeaux et la Gironde offrent un cadre exceptionnel pour célébrer
           un mariage. Entre les belles demeures de caractère, les propriétés

@@ -91,6 +91,7 @@ export default function PhotographeMariageLandes() {
           intro7={"Bien sûr, je peux vous accompagner lorsque cela est nécessaire. Pour réaliser quelques portraits de couple ou organiser les photos avec vos proches, je saurai vous guider afin que tout se passe simplement."}
           intro8={"En revanche, je ne souhaite pas transformer votre mariage en une longue séance photo. Vous n'avez pas besoin de connaître les bonnes poses ni de jouer un rôle devant l'objectif."}
           intro9={"Restez simplement vous-mêmes, profitez de vos invités et vivez pleinement cette journée. Je suis là pour en conserver les plus beaux souvenirs."}
+          subtitle2="Des photos de mariage dans les Landes entre nature, authenticité et élégance"
         />
         <Contact />
       </main>
