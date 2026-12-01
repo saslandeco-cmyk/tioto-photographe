@@ -3,16 +3,19 @@
 import { useState } from "react";
 import styles from "./Approche.module.css";
 
-export default function Approche() {
+export default function Approche({
+  titleLine1 = "Photographe de mariage en Gironde :",
+  titleLine2 = "des photos naturelles et authentiques pour raconter votre histoire",
+}) {
   const [expanded, setExpanded] = useState(false);
 
   return (
     <section id="approche" className={styles.section}>
       <div className={`wrap ${styles.wrap}`}>
         <h2 className={styles.title}>
-          Photographe de mariage en Gironde&nbsp;:
+          {titleLine1}
           <br />
-          des photos naturelles et authentiques pour raconter votre histoire
+          {titleLine2}
         </h2>
 
         <p>

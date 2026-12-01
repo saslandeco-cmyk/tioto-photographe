@@ -78,7 +78,10 @@ export default function PhotographeMariageLandes() {
         <Pricing />
         <Services />
         <Testimonials />
-        <Approche />
+        <Approche
+          titleLine1={"Photographe de mariage dans les Landes :"}
+          titleLine2="des souvenirs authentiques pour revivre chaque émotion"
+        />
         <Contact />
       </main>
       <Footer />
