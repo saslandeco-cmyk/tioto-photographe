@@ -2,17 +2,17 @@ import styles from "./Testimonials.module.css";
 
 const QUOTES = [
   {
-    text: "On avait peur des photos posées pendant des heures. Camille a passé la journée avec nous sans qu'on la remarque vraiment, et le résultat raconte exactement notre mariage, rires compris.",
+    text: "On avait peur des photos posées pendant des heures. Thomas a passé la journée avec nous sans qu'on le remarque vraiment, et le résultat raconte exactement notre mariage, rires compris.",
     name: "Manon & Thibault",
     place: "Mariage à Saint-Émilion, Gironde",
   },
   {
-    text: "Elle connaît chaque recoin de la côte landaise, ça se sent : les photos utilisent la lumière et le lieu comme personne. Aucune photo qui sonne faux dans tout l'album.",
+    text: "Il connaît chaque recoin de la côte landaise, ça se sent : les photos utilisent la lumière et le lieu comme personne. Aucune photo qui sonne faux dans tout l'album.",
     name: "Élodie & Antton",
     place: "Mariage à Hossegor, Landes",
   },
   {
-    text: "On s'est mariés à Ciboure avec la moitié de la famille en Espagne. Camille a géré la logistique sans jamais que ça se sente sur les photos. Que du naturel.",
+    text: "On s'est mariés à Ciboure avec la moitié de la famille en Espagne. Thomas a géré la logistique sans jamais que ça se sente sur les photos. Que du naturel.",
     name: "Iratxe & Paul",
     place: "Mariage à Ciboure, Pays Basque",
   },

@@ -35,9 +35,9 @@ const arimo = Arimo({
 });
 
 const SITE_URL = "https://tioto-photographe-mariage.fr";
-const TITLE = "Photographe mariage Bordeaux, Gironde, Landes & Pays Basque | L'Instant J";
+const TITLE = "Photographe mariage Bordeaux & Gironde | Tioto Photographe";
 const DESCRIPTION =
-  "Photographe de mariage en Gironde (Bordeaux), dans les Landes et au Pays Basque. Des photos naturelles, spontanées et pleines d'émotions. Découvrez mon univers !";
+  "Photographe de mariage à Bordeaux et en Gironde, je capture vos émotions avec des photos naturelles et spontanées. Découvrez mon approche et mes prestations.";
 const OG_IMAGE = "/images/photographe-mariage-bordeaux.webp";
 
 export const metadata = {
@@ -67,8 +67,6 @@ export const metadata = {
 const AREA_SERVED = [
   { "@type": "AdministrativeArea", name: "Gironde" },
   { "@type": "City", name: "Bordeaux" },
-  { "@type": "AdministrativeArea", name: "Landes" },
-  { "@type": "AdministrativeArea", name: "Pays Basque" },
 ];
 
 const LOCAL_BUSINESS_JSON_LD = {
@@ -107,7 +105,7 @@ const LOCAL_BUSINESS_JSON_LD = {
       name: "Photographie et vidéo de mariage",
       serviceType: "Photographie et vidéo de mariage",
       description:
-        "Reportage photo et vidéo de mariage, des préparatifs à la soirée, en Gironde (Bordeaux), dans les Landes et au Pays Basque.",
+        "Reportage photo et vidéo de mariage, des préparatifs à la soirée, à Bordeaux et en Gironde.",
       provider: { "@id": `${SITE_URL}/#business` },
       areaServed: AREA_SERVED,
     },

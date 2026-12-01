@@ -2,11 +2,11 @@ import styles from "./Services.module.css";
 
 const OFFERS = [
   {
-    name: "Élopement",
+    name: "Élopement & micro-mariage",
     time: "2 à 4 heures",
     price: "à partir de 690€",
     detail:
-      "Pour les couples qui se marient à deux, en petit comité ou en secret. Une session resserrée, un seul lieu, la lumière du bon moment.",
+      "Pour un élopement mariage ou un micro-mariage à deux, en petit comité ou en secret. Une session resserrée, un seul lieu, la lumière du bon moment.",
     items: ["1 photographe", "Galerie de 80 photos", "Repérage du lieu inclus"],
   },
   {
@@ -14,16 +14,16 @@ const OFFERS = [
     time: "10 à 12 heures",
     price: "à partir de 1690€",
     detail:
-      "La formule la plus choisie : des préparatifs à la première danse, sans rien manquer des instants qui comptent.",
+      "Le forfait photographe mariage journée complète le plus choisi : des préparatifs à la première danse, sans rien manquer des instants qui comptent.",
     items: ["1 photographe", "Galerie de 400+ photos", "Livraison sous 8 semaines"],
     highlight: true,
   },
   {
-    name: "Destination",
+    name: "Mariage destination",
     time: "Week-end / plusieurs jours",
     price: "sur devis",
     detail:
-      "Pour les mariages qui s'étalent sur deux ou trois jours, entre plusieurs lieux — vignoble, plage, montagne.",
+      "Pour un mariage destination multi-jours, qui s'étale sur deux ou trois jours, entre plusieurs lieux — vignoble, plage, montagne.",
     items: ["Couverture multi-jours", "Déplacement & repérage inclus", "Album imprimé en option"],
   },
 ];
