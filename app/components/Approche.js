@@ -15,6 +15,21 @@ const DEFAULT_INTRO_3 =
 const DEFAULT_SUBTITLE_1 =
   "Photographe de mariage en Gironde : raconter votre journée sans la dénaturer";
 
+const DEFAULT_INTRO_4 =
+  "Chaque mariage est différent. Certains couples organisent une grande réception dans un domaine viticole, d'autres préfèrent une cérémonie intimiste entourés de leurs proches. Il y a les mariages élégants, les ambiances champêtres, les journées décontractées et les soirées qui se terminent au petit matin.";
+
+const DEFAULT_INTRO_5 =
+  "Mais quelle que soit votre façon de célébrer votre union, une chose reste essentielle : profiter pleinement de votre journée.";
+
+const DEFAULT_INTRO_6 =
+  "Mon approche photographique repose sur cette idée. Je privilégie le reportage plutôt que les mises en scène permanentes. Je préfère observer, anticiper et saisir les moments lorsqu'ils se produisent naturellement.";
+
+const DEFAULT_INTRO_7 =
+  "Cela ne signifie pas que je ne vous guiderai jamais. Pour les photos de couple ou les portraits de famille, je peux bien entendu vous accompagner afin d'obtenir de belles images. Mais je tiens surtout à ce que vous restiez vous-mêmes.";
+
+const DEFAULT_INTRO_8 =
+  "Pas besoin de savoir poser, de sourire à la demande ou de regarder constamment l'objectif. L'essentiel est de vivre votre mariage. Je m'occupe de conserver les souvenirs.";
+
 export default function Approche({
   titleLine1 = "Photographe de mariage en Gironde :",
   titleLine2 = "des photos naturelles et authentiques pour raconter votre histoire",
@@ -22,6 +37,12 @@ export default function Approche({
   intro2 = DEFAULT_INTRO_2,
   intro3 = DEFAULT_INTRO_3,
   subtitle1 = DEFAULT_SUBTITLE_1,
+  intro4 = DEFAULT_INTRO_4,
+  intro5 = DEFAULT_INTRO_5,
+  intro6 = DEFAULT_INTRO_6,
+  intro7 = DEFAULT_INTRO_7,
+  intro8 = DEFAULT_INTRO_8,
+  intro9 = "",
 }) {
   const [expanded, setExpanded] = useState(false);
 
@@ -42,34 +63,12 @@ export default function Approche({
           <p>{intro3}</p>
 
           <h3 className={styles.subtitle}>{subtitle1}</h3>
-        <p>
-          Chaque mariage est différent. Certains couples organisent une
-          grande réception dans un domaine viticole, d'autres préfèrent une
-          cérémonie intimiste entourés de leurs proches. Il y a les mariages
-          élégants, les ambiances champêtres, les journées décontractées et
-          les soirées qui se terminent au petit matin.
-        </p>
-        <p>
-          Mais quelle que soit votre façon de célébrer votre union, une chose
-          reste essentielle&nbsp;: profiter pleinement de votre journée.
-        </p>
-        <p>
-          Mon approche photographique repose sur cette idée. Je privilégie le
-          reportage plutôt que les mises en scène permanentes. Je préfère
-          observer, anticiper et saisir les moments lorsqu'ils se produisent
-          naturellement.
-        </p>
-        <p>
-          Cela ne signifie pas que je ne vous guiderai jamais. Pour les
-          photos de couple ou les portraits de famille, je peux bien entendu
-          vous accompagner afin d'obtenir de belles images. Mais je tiens
-          surtout à ce que vous restiez vous-mêmes.
-        </p>
-        <p>
-          Pas besoin de savoir poser, de sourire à la demande ou de regarder
-          constamment l'objectif. L'essentiel est de vivre votre mariage. Je
-          m'occupe de conserver les souvenirs.
-        </p>
+        <p>{intro4}</p>
+        <p>{intro5}</p>
+        <p>{intro6}</p>
+        <p>{intro7}</p>
+        <p>{intro8}</p>
+        {intro9 && <p>{intro9}</p>}
 
         <h3 className={styles.subtitle}>
           Des photos de mariage à Bordeaux pleines de vie et d'émotions

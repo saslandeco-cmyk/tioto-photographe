@@ -85,6 +85,12 @@ export default function PhotographeMariageLandes() {
           intro2={"C'est cette richesse humaine qui me passionne dans mon métier de photographe de mariage. Mon rôle ne consiste pas simplement à produire de jolies images, mais à raconter votre histoire avec sincérité, en conservant les petits détails, les émotions et tous ces moments que vous n'aurez peut-être même pas remarqués sur le moment."}
           intro3={"Si vous recherchez un photographe de mariage dans les Landes, je vous propose une approche naturelle et spontanée de la photographie. Mon objectif est de réaliser un reportage qui vous ressemble, sans artifices inutiles, pour vous permettre de retrouver intacte l'atmosphère de votre mariage lorsque vous regarderez vos photos."}
           subtitle1={"Photographe de mariage dans les Landes : privilégier les instants vrais et les émotions spontanées"}
+          intro4={"Il n'existe pas deux mariages identiques. Certains couples choisissent une réception dans une belle propriété landaise, d'autres préfèrent une célébration en pleine nature, une ambiance bohème ou une journée plus intimiste avec leur famille et leurs amis."}
+          intro5={"Les Landes offrent justement une grande diversité de possibilités pour organiser une belle journée de mariage. Mais au-delà du lieu, de la décoration ou du nombre d'invités, ce qui rend chaque célébration particulière, ce sont avant tout les personnes qui la composent."}
+          intro6={"C'est pourquoi je privilégie une photographie de reportage, dans laquelle les événements se déroulent naturellement. J'observe, je me déplace discrètement et je reste attentif à ce qui se passe autour de moi pour capturer les émotions au bon moment."}
+          intro7={"Bien sûr, je peux vous accompagner lorsque cela est nécessaire. Pour réaliser quelques portraits de couple ou organiser les photos avec vos proches, je saurai vous guider afin que tout se passe simplement."}
+          intro8={"En revanche, je ne souhaite pas transformer votre mariage en une longue séance photo. Vous n'avez pas besoin de connaître les bonnes poses ni de jouer un rôle devant l'objectif."}
+          intro9={"Restez simplement vous-mêmes, profitez de vos invités et vivez pleinement cette journée. Je suis là pour en conserver les plus beaux souvenirs."}
         />
         <Contact />
       </main>
