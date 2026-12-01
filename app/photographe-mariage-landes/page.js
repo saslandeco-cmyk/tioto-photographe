@@ -14,7 +14,7 @@ const SITE_URL = "https://tioto-photographe-mariage.fr";
 const PAGE_PATH = "/photographe-mariage-landes";
 const TITLE = "Photographe mariage Landes | Tioto Films";
 const DESCRIPTION =
-  "Photographe de mariage dans les Landes, je capture vos émotions avec des photos naturelles et spontanées. Découvrez mon approche et mes prestations.";
+  "Photographe de mariage dans les Landes, Tioto Films réalise des reportages photo naturels et spontanés à Dax, Hossegor, Mont-de-Marsan et sur la côte landaise.";
 const OG_IMAGE = "/images/photographe-mariage-bordeaux.webp";
 
 export const metadata = {
