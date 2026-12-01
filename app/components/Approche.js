@@ -93,6 +93,12 @@ export default function Approche({
   intro16 = "",
   subtitle3 = "Des préparatifs à la soirée : aucun moment ne mérite d'être oublié",
   subtitle4 = "Photographie et vidéo de mariage : deux regards complémentaires",
+  intro17 = "La photographie permet de figer un instant précis. Elle conserve un regard, une expression, un geste ou une émotion dans une image que vous pourrez retrouver des années plus tard.",
+  intro18 = "La vidéo apporte une autre dimension. Elle permet de retrouver les voix de vos proches, les discours, les rires, les mouvements et l'ambiance sonore de votre journée.",
+  intro19 = "Passionné de photographie et de cinéma depuis toujours, j'ai développé mon expérience dans ces deux univers pour proposer une approche complémentaire de l'image.",
+  intro20 = "Chez Tioto Films, la photographie et la vidéo peuvent ainsi s'associer pour raconter votre mariage de différentes manières.",
+  intro21 = "L'objectif n'est pas de multiplier les prestations, mais de vous permettre de conserver des souvenirs vivants et fidèles à ce que vous avez réellement vécu.",
+  intro22 = "Chaque couple a ses envies et ses priorités. Nous pouvons donc échanger ensemble afin de construire une prestation adaptée à votre mariage.",
   journeyIntro = DEFAULT_JOURNEY_INTRO,
   journeySections = DEFAULT_JOURNEY_SECTIONS,
 }) {
@@ -146,35 +152,12 @@ export default function Approche({
         ))}
 
         <h3 className={styles.subtitle}>{subtitle4}</h3>
-        <p>
-          La photographie permet de figer un instant précis. Elle conserve un
-          regard, une expression, un geste ou une émotion dans une image que
-          vous pourrez retrouver des années plus tard.
-        </p>
-        <p>
-          La vidéo apporte une autre dimension. Elle permet de retrouver les
-          voix de vos proches, les discours, les rires, les mouvements et
-          l'ambiance sonore de votre journée.
-        </p>
-        <p>
-          Passionné de photographie et de cinéma depuis toujours, j'ai
-          développé mon expérience dans ces deux univers pour proposer une
-          approche complémentaire de l'image.
-        </p>
-        <p>
-          Chez Tioto Films, la photographie et la vidéo peuvent ainsi
-          s'associer pour raconter votre mariage de différentes manières.
-        </p>
-        <p>
-          L'objectif n'est pas de multiplier les prestations, mais de vous
-          permettre de conserver des souvenirs vivants et fidèles à ce que
-          vous avez réellement vécu.
-        </p>
-        <p>
-          Chaque couple a ses envies et ses priorités. Nous pouvons donc
-          échanger ensemble afin de construire une prestation adaptée à votre
-          mariage.
-        </p>
+        <p>{intro17}</p>
+        <p>{intro18}</p>
+        <p>{intro19}</p>
+        <p>{intro20}</p>
+        <p>{intro21}</p>
+        <p>{intro22}</p>
 
         <h3 className={styles.subtitle}>
           Pourquoi choisir Tioto pour votre mariage en Gironde&nbsp;?
