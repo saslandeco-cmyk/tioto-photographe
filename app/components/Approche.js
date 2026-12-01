@@ -107,6 +107,13 @@ export default function Approche({
   intro27 = "Mon objectif est simple : que vous puissiez profiter de votre mariage sans vous soucier des photographies, tout en ayant la certitude que les moments importants seront immortalisés.",
   intro28 = "Et si vous aimez les ambiances conviviales, les émotions sincères et les soirées qui ne manquent pas d'énergie, nous devrions bien nous entendre !",
   intro29 = "",
+  subtitle6 = "Votre photographe de mariage à Bordeaux et dans toute la Gironde",
+  intro30 = "Vous organisez votre mariage à Bordeaux ou dans un autre secteur de la Gironde ? Je serais ravi de découvrir votre projet et d'en discuter avec vous.",
+  intro31 = "Que vous prépariez une grande réception dans un domaine, un mariage champêtre au milieu des vignes ou une célébration plus intimiste, chaque histoire mérite un reportage qui lui ressemble.",
+  intro32 = "Nous pourrons échanger sur votre date, votre lieu de réception, le déroulement de votre journée et vos attentes en matière de photographie et de vidéo.",
+  intro33 = "Vous n'avez pas encore défini tous les détails ? Aucun problème. Il n'est pas nécessaire d'avoir tout organisé pour commencer à discuter de votre projet.",
+  closing1 = "Vous recherchez un photographe de mariage en Gironde et souhaitez des photos naturelles, spontanées et pleines d'émotions ?",
+  closing2 = "Contactez-moi pour me raconter votre histoire et parlons ensemble de votre futur mariage !",
   journeyIntro = DEFAULT_JOURNEY_INTRO,
   journeySections = DEFAULT_JOURNEY_SECTIONS,
 }) {
@@ -176,38 +183,14 @@ export default function Approche({
         <p>{intro28}</p>
         {intro29 && <p>{intro29}</p>}
 
-        <h3 className={styles.subtitle}>
-          Votre photographe de mariage à Bordeaux et dans toute la Gironde
-        </h3>
-        <p>
-          Vous organisez votre mariage à Bordeaux ou dans un autre secteur de
-          la Gironde&nbsp;? Je serais ravi de découvrir votre projet et d'en
-          discuter avec vous.
-        </p>
-        <p>
-          Que vous prépariez une grande réception dans un domaine, un mariage
-          champêtre au milieu des vignes ou une célébration plus intimiste,
-          chaque histoire mérite un reportage qui lui ressemble.
-        </p>
-        <p>
-          Nous pourrons échanger sur votre date, votre lieu de réception, le
-          déroulement de votre journée et vos attentes en matière de
-          photographie et de vidéo.
-        </p>
-        <p>
-          Vous n'avez pas encore défini tous les détails&nbsp;? Aucun
-          problème. Il n'est pas nécessaire d'avoir tout organisé pour
-          commencer à discuter de votre projet.
-        </p>
+        <h3 className={styles.subtitle}>{subtitle6}</h3>
+        <p>{intro30}</p>
+        <p>{intro31}</p>
+        <p>{intro32}</p>
+        <p>{intro33}</p>
 
-        <p className={styles.closing}>
-          Vous recherchez un photographe de mariage en Gironde et souhaitez
-          des photos naturelles, spontanées et pleines d'émotions&nbsp;?
-        </p>
-        <p className={styles.closing}>
-          Contactez-moi pour me raconter votre histoire et parlons ensemble
-          de votre futur mariage&nbsp;!
-        </p>
+        <p className={styles.closing}>{closing1}</p>
+        <p className={styles.closing}>{closing2}</p>
 
           {!expanded && <div className={styles.fade} aria-hidden="true" />}
         </div>

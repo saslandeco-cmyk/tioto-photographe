@@ -117,6 +117,13 @@ export default function PhotographeMariageLandes() {
           intro27="Le jour venu, vous pourrez ainsi profiter de votre célébration avec davantage de sérénité, sans avoir à vous demander constamment si les photographies sont en train d'être réalisées."
           intro28="Mon ambition est de vous remettre un reportage qui vous ressemble, avec des images que vous aurez plaisir à partager, à imprimer et à retrouver au fil des années."
           intro29="Et si vous aimez les ambiances chaleureuses, les moments sincères et les célébrations où la bonne humeur est au rendez-vous, nous avons certainement quelques points communs !"
+          subtitle6="Votre photographe de mariage dans les Landes : parlons de votre projet"
+          intro30="Vous préparez votre mariage dans les Landes et recherchez un photographe capable de raconter votre journée avec naturel et authenticité ? Je serais heureux de découvrir votre projet et d'en apprendre davantage sur votre histoire."
+          intro31="Que vous organisiez une réception dans un domaine près de Dax, une célébration champêtre en Chalosse, un mariage sur la côte landaise ou une fête entourée de vos proches dans un petit village, votre journée mérite un reportage photographique pensé à votre image."
+          intro32="Nous pourrons discuter de votre date, de votre lieu de réception, du déroulement de votre mariage et de vos attentes concernant les photographies et la vidéo."
+          intro33="Vous êtes encore au début de vos préparatifs et certains éléments ne sont pas définitivement arrêtés ? Ce n'est absolument pas un problème. Nous pouvons tout à fait commencer par échanger autour de vos premières idées."
+          closing1="Vous recherchez un photographe de mariage dans les Landes pour immortaliser votre union avec des images lumineuses, naturelles et chargées d'émotions ?"
+          closing2="Contactez Tioto Films pour me parler de votre mariage. Je serai ravi de faire votre connaissance et de vous accompagner dans cette belle aventure !"
         />
         <Contact />
       </main>
