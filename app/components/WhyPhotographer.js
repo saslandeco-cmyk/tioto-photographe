@@ -1,7 +1,17 @@
 import Image from "next/image";
 import styles from "./WhyPhotographer.module.css";
 
-export default function WhyPhotographer() {
+export default function WhyPhotographer({
+  titleLine1 = "Pourquoi investir",
+  titleLine2 = "dans un",
+  titleLine3 = "photographe ?",
+  p1Before = "Votre mariage est une journée unique, magique, qui va filer à toute allure. Une fois la fête finie, que vous restera-t-il ? Les ",
+  p1Highlight = "souvenirs s'estompent, mais vos photos, elles, restent pour toujours !",
+  p2 = "C'est là que j'interviens. Choisir un bon photographe, c'est s'offrir la garantie de revivre chaque éclat de rire, chaque larme de joie et chaque regard complice avec la même intensité.",
+  p3 = "Mon rôle est de capturer la spontanéité et la magie de votre amour sans que vous n'ayez à vous soucier de rien. Ensemble, créons le premier trésor de votre nouvelle vie de mariés ! !",
+  quoteLine1 = "La photo de mariage c'est plus",
+  quoteLine2 = "qu'un simple clic !",
+}) {
   return (
     <section id="pourquoi" className={styles.section}>
       <div className={styles.photoCol}>
@@ -13,11 +23,11 @@ export default function WhyPhotographer() {
           className={styles.photo}
         />
         <h2 className={styles.title}>
-          Pourquoi investir
+          {titleLine1}
           <br />
-          dans un
+          {titleLine2}
           <br />
-          photographe&nbsp;?
+          {titleLine3}
         </h2>
       </div>
 
@@ -35,31 +45,18 @@ export default function WhyPhotographer() {
 
           <div className={styles.paragraph}>
             <p>
-              Votre mariage est une journée unique, magique, qui va filer à
-              toute allure. Une fois la fête finie, que vous restera-t-il&nbsp;?
-              Les{" "}
-              <mark className={styles.highlight}>
-                souvenirs s&rsquo;estompent, mais vos photos, elles, restent pour
-                toujours&nbsp;!
-              </mark>
+              {p1Before}
+              <mark className={styles.highlight}>{p1Highlight}</mark>
             </p>
-            <p>
-              C&rsquo;est là que j&rsquo;interviens. Choisir un bon photographe, c&rsquo;est
-              s&rsquo;offrir la garantie de revivre chaque éclat de rire, chaque
-              larme de joie et chaque regard complice avec la même intensité.
-            </p>
-            <p>
-              Mon rôle est de capturer la spontanéité et la magie de votre
-              amour sans que vous n&rsquo;ayez à vous soucier de rien. Ensemble,
-              créons le premier trésor de votre nouvelle vie de mariés&nbsp;!&nbsp;!
-            </p>
+            <p>{p2}</p>
+            <p>{p3}</p>
           </div>
         </div>
 
         <h3 className={styles.quote}>
-          La photo de mariage c&rsquo;est plus
+          {quoteLine1}
           <br />
-          qu&rsquo;un simple clic&nbsp;!
+          {quoteLine2}
         </h3>
       </div>
     </section>

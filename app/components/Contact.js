@@ -48,7 +48,7 @@ async function getRecaptchaToken() {
   });
 }
 
-export default function Contact() {
+export default function Contact({ intro = "Dites-m'en un peu plus sur votre mariage — date, lieu, ambiance envisagée — et je reviens vers vous sous 48h avec les disponibilités et un devis." }) {
   const [status, setStatus] = useState("idle"); // idle | sending | success | error
   const [errorMsg, setErrorMsg] = useState("");
 
@@ -106,11 +106,7 @@ export default function Contact() {
           <span className="eyebrow" style={{ color: "var(--cream)" }}>
             Contact
           </span>
-          <p className={styles.p}>
-            Dites-m&rsquo;en un peu plus sur votre mariage &mdash; date, lieu, ambiance
-            envisagée &mdash; et je reviens vers vous sous 48h avec les disponibilités
-            et un devis.
-          </p>
+          <p className={styles.p}>{intro}</p>
 
           <dl className={styles.infos}>
             <div>

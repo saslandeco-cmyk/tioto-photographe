@@ -4,7 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import styles from "./Faq.module.css";
 
-const FAQS = [
+const DEFAULT_FAQS = [
   {
     q: "Comment réserver notre date ?",
     a: "Par mail, insta, formulaire ou téléphone.",
@@ -31,16 +31,16 @@ const FAQS = [
   },
 ];
 
-export default function Faq() {
+export default function Faq({ title = "Questions fréquentes ?!", faqs = DEFAULT_FAQS }) {
   const [openIndex, setOpenIndex] = useState(0);
 
   return (
     <section id="faq" className={styles.section}>
       <div className={styles.textCol}>
-        <h2 className={styles.title}>Questions fréquentes&nbsp;?!</h2>
+        <h2 className={styles.title}>{title}</h2>
 
         <ul className={styles.list}>
-          {FAQS.map((item, i) => {
+          {faqs.map((item, i) => {
             const isOpen = openIndex === i;
             return (
               <li key={item.q} className={styles.item}>
