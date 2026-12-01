@@ -51,6 +51,7 @@ export default function Approche({
   intro14 = "Ce sont vos expressions, votre complicité et les personnes qui vous entourent qui donnent toute leur valeur aux images. Une photographie réussie n'est pas uniquement une belle composition : c'est avant tout un souvenir qui vous touche lorsque vous le regardez.",
   intro15 = "Que votre mariage se déroule à Bordeaux, dans le Médoc, du côté de Saint-Émilion, sur le Bassin d'Arcachon ou ailleurs en Gironde, j'aime découvrir votre lieu de réception et imaginer avec vous comment en tirer le meilleur.",
   intro16 = "",
+  subtitle3 = "Des préparatifs à la soirée : aucun moment ne mérite d'être oublié",
 }) {
   const [expanded, setExpanded] = useState(false);
 
@@ -87,10 +88,7 @@ export default function Approche({
         <p>{intro15}</p>
         {intro16 && <p>{intro16}</p>}
 
-        <h3 className={styles.subtitle}>
-          Des préparatifs à la soirée&nbsp;: aucun moment ne mérite d'être
-          oublié
-        </h3>
+        <h3 className={styles.subtitle}>{subtitle3}</h3>
         <p>
           Une journée de mariage passe à une vitesse incroyable. On prépare
           cet événement pendant des mois, parfois même des années, et

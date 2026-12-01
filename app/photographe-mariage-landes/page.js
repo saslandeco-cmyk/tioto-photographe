@@ -99,6 +99,7 @@ export default function PhotographeMariageLandes() {
           intro14={"Je peux ainsi vous accompagner pour votre mariage à Dax, Mont-de-Marsan, Saint-Paul-lès-Dax, Hossegor, Capbreton, Biscarrosse, Mimizan ou encore dans les villages de l'intérieur des Landes."}
           intro15="Mais finalement, le plus beau décor reste celui que vous créez ensemble."
           intro16={"Vos regards, les gestes tendres, les sourires échangés avec vos proches et les émotions partagées donnent toute leur force aux photographies. Ce sont ces détails qui feront que vos images auront une valeur particulière, bien au-delà de leur simple esthétique."}
+          subtitle3="Des préparatifs jusqu'au dernier morceau de musique : raconter votre mariage dans son intégralité"
         />
         <Contact />
       </main>
