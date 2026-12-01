@@ -12,12 +12,16 @@ const DEFAULT_INTRO_2 =
 const DEFAULT_INTRO_3 =
   "Si vous recherchez un photographe de mariage en Gironde ou un professionnel pour réaliser vos photos de mariage à Bordeaux, je vous invite à découvrir mon approche : un reportage vivant, spontané et authentique, où les émotions ont toujours leur place.";
 
+const DEFAULT_SUBTITLE_1 =
+  "Photographe de mariage en Gironde : raconter votre journée sans la dénaturer";
+
 export default function Approche({
   titleLine1 = "Photographe de mariage en Gironde :",
   titleLine2 = "des photos naturelles et authentiques pour raconter votre histoire",
   intro1 = DEFAULT_INTRO_1,
   intro2 = DEFAULT_INTRO_2,
   intro3 = DEFAULT_INTRO_3,
+  subtitle1 = DEFAULT_SUBTITLE_1,
 }) {
   const [expanded, setExpanded] = useState(false);
 
@@ -37,10 +41,7 @@ export default function Approche({
         >
           <p>{intro3}</p>
 
-          <h3 className={styles.subtitle}>
-          Photographe de mariage en Gironde&nbsp;: raconter votre journée
-          sans la dénaturer
-        </h3>
+          <h3 className={styles.subtitle}>{subtitle1}</h3>
         <p>
           Chaque mariage est différent. Certains couples organisent une
           grande réception dans un domaine viticole, d'autres préfèrent une
