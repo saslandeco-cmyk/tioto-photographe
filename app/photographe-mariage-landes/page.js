@@ -8,7 +8,6 @@ import Gallery from "../components/Gallery";
 import Faq from "../components/Faq";
 import Tioto from "../components/Tioto";
 import Pricing from "../components/Pricing";
-import Testimonials from "../components/Testimonials";
 import Approche from "../components/Approche";
 import Contact from "../components/Contact";
 import Footer from "../components/Footer";
@@ -75,7 +74,6 @@ export default function PhotographeMariageLandes() {
         <Faq />
         <Tioto />
         <Pricing />
-        <Testimonials />
         <Approche
           titleLine1={"Photographe de mariage dans les Landes :"}
           titleLine2="des souvenirs authentiques pour revivre chaque émotion"
