@@ -3,7 +3,6 @@ import Vision from "../components/Vision";
 import Match from "../components/Match";
 import WhyPhotographer from "../components/WhyPhotographer";
 import PhotoBanner from "../components/PhotoBanner";
-import Itinerary from "../components/Itinerary";
 import Gallery from "../components/Gallery";
 import Faq from "../components/Faq";
 import Tioto from "../components/Tioto";
@@ -69,7 +68,6 @@ export default function PhotographeMariageLandes() {
         <Match />
         <WhyPhotographer />
         <PhotoBanner />
-        <Itinerary />
         <Gallery />
         <Faq />
         <Tioto />
