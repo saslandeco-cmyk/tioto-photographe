@@ -63,13 +63,41 @@ export default function PhotographeMariageLandes() {
           line2="dans les Landes"
           imageAlt="Un couple de mariés se tient la main et se regarde devant un mur enduit, dans les Landes"
         />
-        <Vision />
+        <Vision
+          p1={"C'est l'alliance de deux personnes, l'engagement d'une vie partagée, et par-dessus tout, une vague de bonheur à célébrer avec les gens qui vous entourent."}
+          p2={"C'est la raison pour laquelle mon approche, « Fiesta Del Amore », s'articule autour de deux piliers : les émotions authentiques, les larmes de joie et les regards qui scellent une promesse. Mais c'est également la célébration, le lâcher-prise, les éclats de rire entre proches, les pas de danse effrénés. C'est cette alchimie qui donne toute sa magie à votre journée."}
+          p3Before={"Mon ambition est de vous laisser un "}
+          p3After={" qui ne se limite pas à illustrer votre histoire, mais qui vous permette de la revivre pleinement ! Du « oui » prononcé avec émotion jusqu'au dernier pas de danse. Attendez-vous à rire, à être émus, et à retrouver toute l'harmonie entre votre amour et la fête que vous aurez imaginée."}
+        />
         <Match />
-        <WhyPhotographer />
+        <WhyPhotographer
+          titleLine1={"Pourquoi faire appel"}
+          titleLine2={"à un"}
+          titleLine3={"photographe ?"}
+          p1Before={"Votre mariage restera l'un des jours les plus marquants de votre vie, mais le temps passe si vite. Une fois la fête terminée, qu'en restera-t-il ? "}
+          p1Highlight={"les souvenirs finissent par s'effacer, mais les photographies, elles, demeurent !"}
+          p2={"C'est précisément mon rôle. Faire appel à un photographe de confiance, c'est avoir la certitude de pouvoir revivre chaque fou rire, chaque larme d'émotion et chaque regard complice, avec la même force qu'au moment où ils ont eu lieu."}
+          p3={"Mon travail consiste à saisir la spontanéité et l'intensité de votre histoire d'amour, sans que vous ayez à vous en préoccuper. Ensemble, construisons le premier souvenir précieux de votre vie à deux !"}
+          quoteLine1={"Un photographe de mariage, c'est"}
+          quoteLine2={"bien plus qu'un simple déclic !"}
+        />
         <PhotoBanner />
-        <Faq />
-        <Tioto />
-        <Pricing />
+        <Faq title={"Questions fréquentes ?!"} faqs={[{"q":"Comment réserver sa date ?","a":"Par mail, sur Instagram, via le formulaire du site ou par téléphone."},{"q":"Comment se passe la prestation le jour J ?","a":"On échange au préalable sur le déroulé de votre journée et vos souhaits, puis je visite les lieux en amont. Le jour J, je reste mobile et discret, du premier regard jusqu'aux derniers pas de danse, sans jamais casser le rythme de la fête."},{"q":"Combien de photos sont livrées ?","a":"Entre 400 et 600 clichés retouchés pour une journée complète, remis dans une galerie en ligne privée, téléchargeable et à partager avec vos proches."},{"q":"Quels sont les délais de livraison ?","a":"Un aperçu de 30 photos coup de cœur est livré sous 15 jours, puis la galerie complète suit sous 6 à 8 semaines."},{"q":"Vous déplacez-vous dans toutes les Landes ?","a":"Oui, avec grand plaisir, de Dax à Hossegor en passant par Mont-de-Marsan. Les frais de déplacement dépendent de la distance et apparaissent clairement dans votre devis."},{"q":"Et en cas d'imprévu de votre part ?","a":"Je collabore avec un réseau de photographes de confiance capables de prendre le relais en cas d'empêchement, pour que votre jour J soit couvert en toutes circonstances."}]} />
+        <Tioto
+          leftP1={"Moi c'est Thomas, papa de la petite Nina, née en 2021."}
+          leftP2={"Sa naissance, un peu compliquée, m'a poussé à recentrer mes priorités autour de ma famille."}
+          leftP3={"C'est ce qui m'a conduit à faire de mon métier de photographe et vidéaste une activité à temps plein, pour mieux concilier vie professionnelle et vie de famille."}
+          leftP4={"Depuis 2022, nous vivons au Pays Basque, un choix qui nous permet, à ma femme et moi, d'élever notre fille dans une région que nous aimons profondément."}
+          rightP1={"Avec mon humour « de papa », comme dit ma femme, je saurai vous mettre à l'aise aussi bien pendant les préparatifs que lors de la séance en couple."}
+          rightP2={"Votre histoire et votre amour sont au cœur de mon travail."}
+          rightP3={"Je privilégie la spontanéité et l'authenticité, tout en restant présent pour vous accompagner si besoin."}
+        />
+        <Pricing
+          title={"Combien coûte un photographe de mariage ?"}
+          p1={"Pour commencer, chaque image est le fruit d'un parcours. Je me suis formé au Canada, puis j'ai complété ce socle par de nombreuses formations spécialisées dans la photographie de mariage. C'est ce travail personnel, associé à ma sensibilité propre, qui donne sa qualité au résultat final."}
+          p2={"Vient ensuite la question du matériel : boîtiers professionnels, optiques, flashs, solutions de sauvegarde sécurisées. Cet équipement représente un investissement de plusieurs milliers d'euros, renouvelé régulièrement pour vous garantir la meilleure qualité possible."}
+          p3={"Enfin, le travail ne s'arrête pas à la fin de votre journée. Un mariage, c'est en moyenne 12 à 14 heures de présence, suivies de nombreuses heures de post-production : tri, retouche et livraison soignée de chaque cliché. Le tarif d'un photographe professionnel ne reflète donc pas seulement sa présence, mais une véritable expertise, une vraie passion et un engagement total pour raconter votre histoire."}
+        />
         <Approche
           titleLine1={"Photographe de mariage dans les Landes :"}
           titleLine2="des souvenirs authentiques pour revivre chaque émotion"
@@ -117,7 +145,7 @@ export default function PhotographeMariageLandes() {
           closing1="Vous recherchez un photographe de mariage dans les Landes pour immortaliser votre union avec des images lumineuses, naturelles et chargées d'émotions ?"
           closing2="Contactez Tioto Films pour me parler de votre mariage. Je serai ravi de faire votre connaissance et de vous accompagner dans cette belle aventure !"
         />
-        <Contact />
+        <Contact intro="Parlez-moi de votre mariage dans les Landes — date, lieu, ambiance souhaitée — je vous réponds sous 48h avec mes disponibilités et un devis personnalisé." />
       </main>
       <Footer />
     </>
