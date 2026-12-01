@@ -25,6 +25,23 @@
   color: rgba(250, 245, 236, 0.5);
 }
 
+.pageLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  font-family: var(--font-arimo);
+  font-size: 12.5px;
+}
+
+.pageLinks a {
+  color: rgba(250, 245, 236, 0.5);
+  text-decoration: underline;
+}
+
+.pageLinks a:hover {
+  color: var(--cream);
+}
+
 .cookieLink {
   margin: 0;
   padding: 0;
