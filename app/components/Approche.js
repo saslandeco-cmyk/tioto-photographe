@@ -92,6 +92,7 @@ export default function Approche({
   intro15 = "Que votre mariage se déroule à Bordeaux, dans le Médoc, du côté de Saint-Émilion, sur le Bassin d'Arcachon ou ailleurs en Gironde, j'aime découvrir votre lieu de réception et imaginer avec vous comment en tirer le meilleur.",
   intro16 = "",
   subtitle3 = "Des préparatifs à la soirée : aucun moment ne mérite d'être oublié",
+  subtitle4 = "Photographie et vidéo de mariage : deux regards complémentaires",
   journeyIntro = DEFAULT_JOURNEY_INTRO,
   journeySections = DEFAULT_JOURNEY_SECTIONS,
 }) {
@@ -144,9 +145,7 @@ export default function Approche({
           </Fragment>
         ))}
 
-        <h3 className={styles.subtitle}>
-          Photographie et vidéo de mariage&nbsp;: deux regards complémentaires
-        </h3>
+        <h3 className={styles.subtitle}>{subtitle4}</h3>
         <p>
           La photographie permet de figer un instant précis. Elle conserve un
           regard, une expression, un geste ou une émotion dans une image que
