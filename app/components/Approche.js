@@ -99,6 +99,14 @@ export default function Approche({
   intro20 = "Chez Tioto Films, la photographie et la vidéo peuvent ainsi s'associer pour raconter votre mariage de différentes manières.",
   intro21 = "L'objectif n'est pas de multiplier les prestations, mais de vous permettre de conserver des souvenirs vivants et fidèles à ce que vous avez réellement vécu.",
   intro22 = "Chaque couple a ses envies et ses priorités. Nous pouvons donc échanger ensemble afin de construire une prestation adaptée à votre mariage.",
+  subtitle5 = "Pourquoi choisir Tioto pour votre mariage en Gironde ?",
+  intro23 = "Derrière Tioto Films, il y a Thomas. Passionné par l'image depuis toujours et originaire de la région bordelaise, j'ai consacré plusieurs années à la photographie professionnelle avant de développer mon activité de vidéaste de mariage.",
+  intro24 = "Ce parcours m'a permis de construire une approche qui me ressemble : humaine, spontanée et sans artifices inutiles.",
+  intro25 = "Je suis convaincu qu'un bon photographe de mariage doit avant tout savoir se faire oublier lorsque c'est nécessaire, tout en étant présent au bon moment.",
+  intro26 = "J'aime discuter avec les mariés, rencontrer leurs proches et créer une relation de confiance avant le grand jour. Plus nous avons appris à nous connaître, plus il est facile de travailler ensemble dans une ambiance détendue.",
+  intro27 = "Mon objectif est simple : que vous puissiez profiter de votre mariage sans vous soucier des photographies, tout en ayant la certitude que les moments importants seront immortalisés.",
+  intro28 = "Et si vous aimez les ambiances conviviales, les émotions sincères et les soirées qui ne manquent pas d'énergie, nous devrions bien nous entendre !",
+  intro29 = "",
   journeyIntro = DEFAULT_JOURNEY_INTRO,
   journeySections = DEFAULT_JOURNEY_SECTIONS,
 }) {
@@ -159,40 +167,14 @@ export default function Approche({
         <p>{intro21}</p>
         <p>{intro22}</p>
 
-        <h3 className={styles.subtitle}>
-          Pourquoi choisir Tioto pour votre mariage en Gironde&nbsp;?
-        </h3>
-        <p>
-          Derrière Tioto Films, il y a Thomas. Passionné par l'image depuis
-          toujours et originaire de la région bordelaise, j'ai consacré
-          plusieurs années à la photographie professionnelle avant de
-          développer mon activité de vidéaste de mariage.
-        </p>
-        <p>
-          Ce parcours m'a permis de construire une approche qui me
-          ressemble&nbsp;: humaine, spontanée et sans artifices inutiles.
-        </p>
-        <p>
-          Je suis convaincu qu'un bon photographe de mariage doit avant tout
-          savoir se faire oublier lorsque c'est nécessaire, tout en étant
-          présent au bon moment.
-        </p>
-        <p>
-          J'aime discuter avec les mariés, rencontrer leurs proches et créer
-          une relation de confiance avant le grand jour. Plus nous avons
-          appris à nous connaître, plus il est facile de travailler ensemble
-          dans une ambiance détendue.
-        </p>
-        <p>
-          Mon objectif est simple&nbsp;: que vous puissiez profiter de votre
-          mariage sans vous soucier des photographies, tout en ayant la
-          certitude que les moments importants seront immortalisés.
-        </p>
-        <p>
-          Et si vous aimez les ambiances conviviales, les émotions sincères
-          et les soirées qui ne manquent pas d'énergie, nous devrions bien
-          nous entendre&nbsp;!
-        </p>
+        <h3 className={styles.subtitle}>{subtitle5}</h3>
+        <p>{intro23}</p>
+        <p>{intro24}</p>
+        <p>{intro25}</p>
+        <p>{intro26}</p>
+        <p>{intro27}</p>
+        <p>{intro28}</p>
+        {intro29 && <p>{intro29}</p>}
 
         <h3 className={styles.subtitle}>
           Votre photographe de mariage à Bordeaux et dans toute la Gironde

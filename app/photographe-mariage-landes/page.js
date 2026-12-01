@@ -109,6 +109,14 @@ export default function PhotographeMariageLandes() {
           intro20="Avec Tioto Films, je peux ainsi vous accompagner dans la réalisation de vos photographies et de votre film de mariage."
           intro21="Ces deux disciplines se complètent naturellement pour conserver une trace plus complète de votre journée. Les photos racontent les instants décisifs tandis que la vidéo restitue le mouvement et l'ambiance qui les entourent."
           intro22="Chaque mariage étant différent, nous pouvons prendre le temps de discuter de vos envies et de vos priorités afin de définir ensemble la formule qui correspond le mieux à votre projet."
+          subtitle5="Pourquoi choisir Tioto Films pour votre mariage dans les Landes ?"
+          intro23="Derrière Tioto Films, il y a Thomas, un passionné d'image qui aime avant tout raconter les histoires humaines à travers la photographie et la vidéo."
+          intro24="Après plusieurs années consacrées à la photographie professionnelle, j'ai développé mon activité de vidéaste de mariage avec la même envie : créer des souvenirs sincères, vivants et fidèles aux personnes que je rencontre."
+          intro25="Mon approche repose sur la simplicité, l'écoute et la spontanéité. Je pense qu'un photographe de mariage doit savoir trouver le bon équilibre entre discrétion et présence. Il faut être suffisamment attentif pour ne manquer aucun moment important, sans pour autant devenir le centre de l'attention."
+          intro26="J'accorde également beaucoup d'importance aux échanges avant le mariage. Faire connaissance, comprendre vos attentes et découvrir votre manière de voir cette journée permet d'établir une relation de confiance."
+          intro27="Le jour venu, vous pourrez ainsi profiter de votre célébration avec davantage de sérénité, sans avoir à vous demander constamment si les photographies sont en train d'être réalisées."
+          intro28="Mon ambition est de vous remettre un reportage qui vous ressemble, avec des images que vous aurez plaisir à partager, à imprimer et à retrouver au fil des années."
+          intro29="Et si vous aimez les ambiances chaleureuses, les moments sincères et les célébrations où la bonne humeur est au rendez-vous, nous avons certainement quelques points communs !"
         />
         <Contact />
       </main>
