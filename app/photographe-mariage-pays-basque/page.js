@@ -71,7 +71,12 @@ export default function PhotographeMariagePaysBasque() {
           p3After={" bien plus qu'un simple récit en images : un véritable voyage dans le temps qui vous permettra de ressentir à nouveau chaque instant de cette journée exceptionnelle ! De l'émotion intense de votre engagement aux derniers instants de fête sur la piste de danse. Préparez-vous à sourire, à verser quelques larmes et à retrouver toute la magie de cette journée, où votre histoire d'amour rencontre la joie de ceux qui la célèbrent à vos côtés."}
         />
         <Match />
-        <WhyPhotographer />
+        <WhyPhotographer
+          p1Before="Votre mariage est un moment exceptionnel, rempli d'émotions, qui passera à une vitesse folle. Une fois cette belle journée terminée, que restera-t-il ? "
+          p1Highlight="Les instants s'effacent peu à peu, mais vos photographies traversent le temps et préservent ces précieux souvenirs !"
+          p2="C'est ici que mon travail prend tout son sens. Faire appel à un photographe, c'est choisir de pouvoir revivre chaque sourire, chaque émotion, chaque regard tendre et chaque instant de complicité avec la même intensité."
+          p3="Mon objectif est d'immortaliser la beauté de votre histoire et la sincérité de vos émotions, tout en vous laissant profiter pleinement de votre journée. Ensemble, faisons de vos photos le premier grand trésor de votre vie à deux !"
+        />
         <PhotoBanner />
         <Faq />
         <Tioto />
