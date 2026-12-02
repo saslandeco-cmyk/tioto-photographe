@@ -65,7 +65,7 @@ export default function PhotographeMariagePaysBasque() {
         />
         <Vision
           p1={"C'est la rencontre de deux êtres, le début d'une nouvelle aventure à partager, mais également une journée remplie de bonheur, de complicité et de festivités entourés de vos proches."}
-          p2={"C'est autour de cette belle dualité que s'articule ma vision, « Fiesta Del Amore » : capturer toute l'intensité de vos sentiments, les émotions sincères, les larmes de joie et ces petits instants de tendresse qui rendent votre histoire si particulière. Mais aussi immortaliser l'énergie de la fête, les éclats de rire, la spontanéité des retrouvailles entre amis et les danses jusqu'au bout de la nuit. Parce que c'est dans cet équilibre entre amour et célébration que réside toute la beauté de votre mariage."}
+          p2={"C'est autour de cette belle dualité que s'articule ma vision, « Fiesta Del Amore » : capturer toute l'intensité de vos sentiments, les émotions sincères, les larmes de joie et ces petits instants de tendresse qui rendent votre histoire si particulière. Mais aussi immortaliser l'énergie de la fête, les éclats de rire, la spontanéité des retrouvailles entre amis et les danses jusqu'au bout de la nuit."}
           p3Before={"Mon ambition est de créer un "}
           p3After={" bien plus qu'un simple récit en images : un véritable voyage dans le temps qui vous permettra de ressentir à nouveau chaque instant de cette journée exceptionnelle ! De l'émotion intense de votre engagement aux derniers instants de fête sur la piste de danse. Préparez-vous à sourire, à verser quelques larmes et à retrouver toute la magie de cette journée, où votre histoire d'amour rencontre la joie de ceux qui la célèbrent à vos côtés."}
         />
