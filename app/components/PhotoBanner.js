@@ -1,7 +1,7 @@
 import Image from "next/image";
 import styles from "./PhotoBanner.module.css";
 
-export default function PhotoBanner() {
+export default function PhotoBanner({ caption = "Sortie de cérémonie, Gironde" }) {
   return (
     <section className={styles.section}>
       <Image
@@ -12,7 +12,7 @@ export default function PhotoBanner() {
         sizes="100vw"
         className={styles.photo}
       />
-      <span className={styles.caption}>Sortie de cérémonie, Landes</span>
+      <span className={styles.caption}>{caption}</span>
     </section>
   );
 }

@@ -81,7 +81,7 @@ export default function PhotographeMariageLandes() {
           quoteLine1={"Un photographe de mariage, c'est"}
           quoteLine2={"bien plus qu'un simple déclic !"}
         />
-        <PhotoBanner />
+        <PhotoBanner caption="Sortie de cérémonie, Landes" />
         <Faq title={"Questions fréquentes ?!"} faqs={[{"q":"Comment réserver sa date ?","a":"Par mail, sur Instagram, via le formulaire du site ou par téléphone."},{"q":"Comment se passe la prestation le jour J ?","a":"On échange au préalable sur le déroulé de votre journée et vos souhaits, puis je visite les lieux en amont. Le jour J, je reste mobile et discret, du premier regard jusqu'aux derniers pas de danse, sans jamais casser le rythme de la fête."},{"q":"Combien de photos sont livrées ?","a":"Entre 400 et 600 clichés retouchés pour une journée complète, remis dans une galerie en ligne privée, téléchargeable et à partager avec vos proches."},{"q":"Quels sont les délais de livraison ?","a":"Un aperçu de 30 photos coup de cœur est livré sous 15 jours, puis la galerie complète suit sous 6 à 8 semaines."},{"q":"Vous déplacez-vous dans toutes les Landes ?","a":"Oui, avec grand plaisir, de Dax à Hossegor en passant par Mont-de-Marsan. Les frais de déplacement dépendent de la distance et apparaissent clairement dans votre devis."},{"q":"Et en cas d'imprévu de votre part ?","a":"Je collabore avec un réseau de photographes de confiance capables de prendre le relais en cas d'empêchement, pour que votre jour J soit couvert en toutes circonstances."}]} />
         <Tioto
           leftP1={"Moi c'est Thomas, papa de la petite Nina, née en 2021."}

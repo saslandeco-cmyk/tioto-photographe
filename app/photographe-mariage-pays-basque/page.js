@@ -82,7 +82,7 @@ export default function PhotographeMariagePaysBasque() {
           quoteLine1="Un mariage se raconte"
           quoteLine2="bien au-delà d'un clic !"
         />
-        <PhotoBanner />
+        <PhotoBanner caption="Sortie de cérémonie, Pays Basque" />
         <Faq faqs={[{"q":"Comment réserver sa date ?","a":"Par mail, message Instagram, formulaire du site ou par téléphone, selon ce qui vous arrange le plus."},{"q":"Comment se déroule la journée avec vous ?","a":"Nous échangeons en amont sur le déroulé et vos envies, puis je repère les lieux avant le jour J. Le jour même, je reste discret et mobile, des préparatifs jusqu'aux derniers pas de danse, sans jamais ralentir la fête."},{"q":"Combien de photos seront livrées ?","a":"Comptez entre 400 et 600 photos retouchées pour une journée complète, livrées dans une galerie privée en ligne, téléchargeable et facile à partager avec vos proches."},{"q":"Sous combien de temps recevons-nous nos photos ?","a":"Une sélection de 30 photos coup de cœur arrive sous 15 jours, puis la galerie complète est livrée sous 6 à 8 semaines."},{"q":"Vous déplacez-vous sur tout le Pays Basque ?","a":"Avec grand plaisir, de Bayonne à Hendaye en passant par Biarritz, Anglet ou Saint-Jean-de-Luz. Le coût du déplacement dépend simplement de la distance et figure clairement dans votre devis."},{"q":"Que se passe-t-il si vous êtes indisponible le jour J ?","a":"Je travaille avec un réseau de photographes de confiance capables de prendre le relais en cas d'imprévu, pour que votre mariage reste couvert quoi qu'il arrive."}]} />
         <Tioto
           leftP1={"Je m'appelle Thomas, papa de la petite Nina, née en 2021."}
