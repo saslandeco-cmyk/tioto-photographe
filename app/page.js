@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Hero from "./components/Hero";
 import Vision from "./components/Vision";
 import Match from "./components/Match";
@@ -22,7 +23,15 @@ export default function Home() {
         <Faq />
         <Tioto />
         <Pricing />
-        <Approche />
+        <Approche
+          intro16b={[
+            "Je me déplace également en dehors de la Gironde : retrouvez mon travail de ",
+            <Link href="/photographe-mariage-pays-basque" key="pays-basque">photographe mariage Pays Basque</Link>,
+            " ou de ",
+            <Link href="/photographe-mariage-landes" key="landes">photographe mariage Landes</Link>,
+            ".",
+          ]}
+        />
         <Contact />
       </main>
       <Footer />
