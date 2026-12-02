@@ -14,6 +14,7 @@ export default function Hero({
         alt={imageAlt}
         fill
         priority
+        quality={65}
         sizes="100vw"
         className={styles.image}
       />

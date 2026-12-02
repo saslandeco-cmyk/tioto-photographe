@@ -19,6 +19,7 @@ export default function WhyPhotographer({
           src="/images/why-couple.avif"
           alt="Les mariés main dans la main, bras levés, au coucher du soleil"
           fill
+          quality={65}
           sizes="(max-width: 900px) 100vw, 42vw"
           className={styles.photo}
         />
@@ -38,6 +39,7 @@ export default function WhyPhotographer({
               src="/images/why-bride.avif"
               alt="Portrait de la mariée sous son voile, lumière de fin de journée"
               fill
+              quality={65}
               sizes="(max-width: 900px) 60vw, 260px"
               className={styles.photo}
             />

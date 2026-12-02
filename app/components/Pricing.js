@@ -18,6 +18,7 @@ export default function Pricing({
               src="/images/prix-left.avif"
               alt="La mariée souriante, voile porté par le vent, sur une terrasse"
               fill
+              quality={65}
               sizes="(max-width: 900px) 100vw, 26vw"
               className={styles.img}
             />
@@ -34,6 +35,7 @@ export default function Pricing({
               src="/images/prix-right.avif"
               alt="Les mariés front contre front, souriants, le jour du mariage"
               fill
+              quality={65}
               sizes="(max-width: 900px) 100vw, 26vw"
               className={styles.img}
             />

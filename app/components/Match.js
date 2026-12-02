@@ -10,6 +10,7 @@ export default function Match() {
         src="/images/match.avif"
         alt="Coupes de champagne entrechoquées avec des stickers Bride Squad, ambiance EVJF"
         fill
+        quality={65}
         sizes="100vw"
         className={styles.photo}
       />

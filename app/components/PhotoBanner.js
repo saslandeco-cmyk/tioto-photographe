@@ -8,6 +8,7 @@ export default function PhotoBanner() {
         src="/images/couloir.avif"
         alt="Les mariés se tiennent la main en souriant, dans un couloir de cinéma vintage"
         fill
+        quality={65}
         sizes="100vw"
         className={styles.photo}
       />

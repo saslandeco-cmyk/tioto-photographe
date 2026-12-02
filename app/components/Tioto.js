@@ -17,6 +17,7 @@ export default function Tioto({
         src="/images/tioto.avif"
         alt="Le photographe, verre à la main, dans une baignoire vintage en marbre"
         fill
+        quality={65}
         sizes="100vw"
         className={styles.photo}
       />

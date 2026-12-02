@@ -18,6 +18,7 @@ export default function Vision({
             src="/images/vision.avif"
             alt="Invités et mariés dansant et riant pendant la fête, lunettes en forme de cœur"
             fill
+            quality={65}
             sizes="(max-width: 900px) 100vw, 81vw"
             className={styles.photo}
           />

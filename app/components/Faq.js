@@ -68,6 +68,7 @@ export default function Faq({ title = "Questions fréquentes ?!", faqs = DEFAUL
           src="/images/faq.avif"
           alt="Les mariés s'enlacent tendrement sur la plage"
           fill
+          quality={65}
           sizes="(max-width: 900px) 100vw, 42vw"
           className={styles.photo}
         />
