@@ -64,6 +64,7 @@ export default function PhotographeMariagePaysBasque() {
           imageAlt="Un couple de mariés se tient la main et se regarde devant un mur enduit, au Pays Basque"
         />
         <Vision
+          cardBottom="2%"
           p1={"C'est la rencontre de deux êtres, le début d'une nouvelle aventure à partager, mais également une journée remplie de bonheur, de complicité et de festivités entourés de vos proches."}
           p2={"C'est autour de cette belle dualité que s'articule ma vision, « Fiesta Del Amore » : capturer toute l'intensité de vos sentiments, les émotions sincères, les larmes de joie et ces petits instants de tendresse qui rendent votre histoire si particulière. Mais aussi immortaliser l'énergie de la fête, les éclats de rire, la spontanéité des retrouvailles entre amis et les danses jusqu'au bout de la nuit."}
           p3Before={"Mon ambition est de créer un "}
