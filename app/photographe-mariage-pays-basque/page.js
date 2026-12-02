@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Hero from "../components/Hero";
 import Vision from "../components/Vision";
 import Match from "../components/Match";
@@ -118,6 +119,13 @@ export default function PhotographeMariagePaysBasque() {
           intro13={"Mais au fond, le plus important n'est pas le décor."}
           intro14={"Ce sont vos expressions, votre complicité et les personnes qui vous entourent qui donnent toute sa valeur à chaque image. Une belle photo n'est pas qu'une belle composition : c'est avant tout un souvenir qui vous touche quand vous le regardez."}
           intro15={"Que votre mariage ait lieu à Biarritz, Bayonne, Saint-Jean-de-Luz ou dans un village de l'intérieur des terres, j'aime découvrir votre lieu de réception et réfléchir avec vous à la meilleure façon d'en tirer parti."}
+          intro16={[
+            "Je me déplace également au-delà du Pays Basque : retrouvez mon travail de ",
+            <Link href="/photographe-mariage-landes" key="landes">photographe mariage Landes</Link>,
+            " ou de ",
+            <Link href="/" key="home">photographe mariage Bordeaux et Gironde</Link>,
+            ".",
+          ]}
           subtitle3={"Des préparatifs à la dernière danse : rien ne doit être oublié"}
           journeyIntro={["Une journée de mariage file à une vitesse folle. On la prépare pendant des mois, parfois des années, et pourtant, le jour J, tout semble se dérouler en quelques heures seulement.","C'est pourquoi j'accorde une attention particulière à l'ensemble du reportage, du premier instant au dernier."]}
           journeySections={[{"title":"Les préparatifs","paragraphs":["C'est souvent là que les premières émotions apparaissent : les derniers réglages de la tenue, les proches qui s'activent autour de vous, les conseils de dernière minute et parfois une larme qu'on retient difficilement.","Ces instants-là posent les bases de votre journée et méritent pleinement leur place dans votre histoire."]},{"title":"La cérémonie","paragraphs":["Civile, religieuse ou laïque, la cérémonie concentre une multitude d'émotions : les regards échangés, les discours, les alliances, et bien sûr le premier baiser.","Je veille à immortaliser ces instants avec discrétion, sans jamais perturber le déroulement de votre engagement."]},{"title":"Le cocktail et les retrouvailles","paragraphs":["C'est le moment où les invités se retrouvent enfin, où les discussions s'animent et où les sourires se multiplient.","J'apprécie particulièrement ces instants spontanés : ils donnent toute sa vie à un reportage de mariage."]},{"title":"Les photos de couple et de groupe","paragraphs":["Il est toujours agréable de garder quelques belles photos avec les personnes qui comptent le plus pour vous, ainsi qu'un petit moment à deux pour des portraits de couple dans un cadre qui vous plaît.","L'idée reste simple : profiter de ce moment sans vous éloigner trop longtemps de vos invités."]},{"title":"La soirée et la fête","paragraphs":["Et puis vient le moment que j'aime particulièrement : la fête !","Les invités se lâchent, les témoins investissent la piste, les danses s'enchaînent et les situations improbables ne manquent jamais. C'est souvent là que naissent les souvenirs les plus marquants.","Un bon reportage de mariage doit aussi savoir raconter cette ambiance-là."]}]}
