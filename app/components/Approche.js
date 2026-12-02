@@ -91,6 +91,7 @@ export default function Approche({
   intro14 = "Ce sont vos expressions, votre complicité et les personnes qui vous entourent qui donnent toute leur valeur aux images. Une photographie réussie n'est pas uniquement une belle composition : c'est avant tout un souvenir qui vous touche lorsque vous le regardez.",
   intro15 = "Que votre mariage se déroule à Bordeaux, dans le Médoc, du côté de Saint-Émilion, sur le Bassin d'Arcachon ou ailleurs en Gironde, j'aime découvrir votre lieu de réception et imaginer avec vous comment en tirer le meilleur.",
   intro16 = "",
+  intro16b = "",
   subtitle3 = "Des préparatifs à la soirée : aucun moment ne mérite d'être oublié",
   subtitle4 = "Photographie et vidéo de mariage : deux regards complémentaires",
   intro17 = "La photographie permet de figer un instant précis. Elle conserve un regard, une expression, un geste ou une émotion dans une image que vous pourrez retrouver des années plus tard.",
@@ -151,6 +152,7 @@ export default function Approche({
         <p>{intro14}</p>
         <p>{intro15}</p>
         {intro16 && <p>{intro16}</p>}
+        {intro16b && <p>{intro16b}</p>}
 
         <h3 className={styles.subtitle}>{subtitle3}</h3>
         {journeyIntro.map((p, i) => (
