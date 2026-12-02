@@ -12,7 +12,7 @@ export default function PhotoBanner({ caption = "Sortie de cérémonie, Gironde"
         sizes="100vw"
         className={styles.photo}
       />
-      <span className={styles.caption}>{caption}</span>
+      {caption && <span className={styles.caption}>{caption}</span>}
     </section>
   );
 }
