@@ -70,11 +70,6 @@ const AREA_SERVED = [
   { "@type": "Place", name: "Pays Basque" },
 ];
 
-const BORDEAUX_GIRONDE_AREA_SERVED = [
-  { "@type": "AdministrativeArea", name: "Gironde" },
-  { "@type": "City", name: "Bordeaux" },
-];
-
 const LOCAL_BUSINESS_JSON_LD = {
   "@context": "https://schema.org",
   "@graph": [
@@ -106,17 +101,6 @@ const LOCAL_BUSINESS_JSON_LD = {
       name: "Thomas Poyau",
       jobTitle: "Photographe de mariage",
       worksFor: { "@id": `${SITE_URL}/#organization` },
-    },
-    {
-      "@type": "Service",
-      "@id": `${SITE_URL}/#service-photographie-mariage`,
-      name: "Photographie de mariage à Bordeaux et en Gironde",
-      serviceType: "Photographie de mariage",
-      description:
-        "Reportage photographique de mariage à Bordeaux et en Gironde : préparatifs, cérémonie, photos de couple, portraits de famille, cocktail et soirée. Une approche naturelle et spontanée pour immortaliser les émotions et les moments importants de votre journée.",
-      url: `${SITE_URL}/`,
-      provider: { "@id": `${SITE_URL}/#organization` },
-      areaServed: BORDEAUX_GIRONDE_AREA_SERVED,
     },
   ],
 };

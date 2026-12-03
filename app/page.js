@@ -11,9 +11,31 @@ import Approche from "./components/Approche";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 
+const SITE_URL = "https://tioto-photographe-mariage.fr";
+
+const SERVICE_JSON_LD = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": `${SITE_URL}/#service-photographie-mariage`,
+  name: "Photographie de mariage à Bordeaux et en Gironde",
+  serviceType: "Photographie de mariage",
+  description:
+    "Reportage photographique de mariage à Bordeaux et en Gironde : préparatifs, cérémonie, photos de couple, portraits de famille, cocktail et soirée. Une approche naturelle et spontanée pour immortaliser les émotions et les moments importants de votre journée.",
+  url: `${SITE_URL}/`,
+  provider: { "@id": `${SITE_URL}/#organization` },
+  areaServed: [
+    { "@type": "AdministrativeArea", name: "Gironde" },
+    { "@type": "City", name: "Bordeaux" },
+  ],
+};
+
 export default function Home() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(SERVICE_JSON_LD) }}
+      />
       <main>
         <Hero />
         <Vision />
