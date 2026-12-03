@@ -66,7 +66,8 @@ export const metadata = {
 
 const AREA_SERVED = [
   { "@type": "AdministrativeArea", name: "Gironde" },
-  { "@type": "City", name: "Bordeaux" },
+  { "@type": "AdministrativeArea", name: "Landes" },
+  { "@type": "Place", name: "Pays Basque" },
 ];
 
 const LOCAL_BUSINESS_JSON_LD = {
@@ -74,39 +75,42 @@ const LOCAL_BUSINESS_JSON_LD = {
   "@graph": [
     {
       "@type": "ProfessionalService",
-      "@id": `${SITE_URL}/#business`,
-      name: "L'Instant J — Tioto Films",
-      description: DESCRIPTION,
-      url: SITE_URL,
-      email: "contact@tioto.fr",
+      "@id": `${SITE_URL}/#organization`,
+      name: "Tioto Films",
+      url: `${SITE_URL}/`,
+      description:
+        "Photographe professionnel spécialisé dans les reportages de mariage naturels, spontanés et authentiques à Bordeaux, en Gironde, dans les Landes et au Pays Basque.",
       telephone: "+33783873625",
-      areaServed: AREA_SERVED,
+      email: "contact@tioto.fr",
+      taxID: "845069756",
       address: {
         "@type": "PostalAddress",
-        addressRegion: "Nouvelle-Aquitaine",
+        streetAddress: "40 Bis Avenue Oihan Alde",
+        postalCode: "64500",
+        addressLocality: "Ciboure",
         addressCountry: "FR",
       },
+      areaServed: AREA_SERVED,
       founder: { "@id": `${SITE_URL}/#thomas` },
-      makesOffer: { "@id": `${SITE_URL}/#service` },
+      makesOffer: { "@id": `${SITE_URL}/#service-photographie-mariage` },
+      sameAs: ["https://www.instagram.com/tioto_films/"],
     },
     {
       "@type": "Person",
       "@id": `${SITE_URL}/#thomas`,
-      name: "Thomas",
-      jobTitle: "Photographe et vidéaste de mariage",
-      description:
-        "Photographe et vidéaste de mariage, formé au Canada et originaire de la région bordelaise, installé au Pays Basque depuis 2022.",
-      worksFor: { "@id": `${SITE_URL}/#business` },
-      url: SITE_URL,
+      name: "Thomas Poyau",
+      jobTitle: "Photographe de mariage",
+      worksFor: { "@id": `${SITE_URL}/#organization` },
     },
     {
       "@type": "Service",
-      "@id": `${SITE_URL}/#service`,
-      name: "Photographie et vidéo de mariage",
-      serviceType: "Photographie et vidéo de mariage",
+      "@id": `${SITE_URL}/#service-photographie-mariage`,
+      name: "Photographie de mariage à Bordeaux et en Gironde",
+      serviceType: "Photographie de mariage",
       description:
-        "Reportage photo et vidéo de mariage, des préparatifs à la soirée, à Bordeaux et en Gironde.",
-      provider: { "@id": `${SITE_URL}/#business` },
+        "Reportage photographique de mariage à Bordeaux et en Gironde : préparatifs, cérémonie, photos de couple, portraits de famille, cocktail et soirée. Une approche naturelle et spontanée pour immortaliser les émotions et les moments importants de votre journée.",
+      url: `${SITE_URL}/`,
+      provider: { "@id": `${SITE_URL}/#organization` },
       areaServed: AREA_SERVED,
     },
   ],

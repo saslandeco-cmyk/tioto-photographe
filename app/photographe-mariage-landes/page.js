@@ -49,7 +49,7 @@ const SERVICE_JSON_LD = {
   description:
     "Reportage photo et vidéo de mariage, des préparatifs à la soirée, dans les Landes.",
   areaServed: { "@type": "AdministrativeArea", name: "Landes" },
-  provider: { "@id": `${SITE_URL}/#business` },
+  provider: { "@id": `${SITE_URL}/#organization` },
 };
 
 export default function PhotographeMariageLandes() {

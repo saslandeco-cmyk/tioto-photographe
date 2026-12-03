@@ -49,7 +49,7 @@ const SERVICE_JSON_LD = {
   description:
     "Reportage photo et vidéo de mariage, des préparatifs à la soirée, au Pays Basque.",
   areaServed: { "@type": "AdministrativeArea", name: "Pays Basque" },
-  provider: { "@id": `${SITE_URL}/#business` },
+  provider: { "@id": `${SITE_URL}/#organization` },
 };
 
 export default function PhotographeMariagePaysBasque() {
