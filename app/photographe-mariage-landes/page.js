@@ -44,12 +44,14 @@ export const metadata = {
 const SERVICE_JSON_LD = {
   "@context": "https://schema.org",
   "@type": "Service",
-  name: "Photographie et vidéo de mariage dans les Landes",
-  serviceType: "Photographie et vidéo de mariage",
+  "@id": `${SITE_URL}${PAGE_PATH}/#service-photographie-mariage-landes`,
+  name: "Photographie de mariage dans les Landes",
+  serviceType: "Photographie de mariage",
   description:
-    "Reportage photo et vidéo de mariage, des préparatifs à la soirée, dans les Landes.",
-  areaServed: { "@type": "AdministrativeArea", name: "Landes" },
+    "Reportage photographique de mariage dans les Landes : préparatifs, cérémonie, photos de couple, portraits de famille, cocktail et soirée. Une approche naturelle et spontanée pour immortaliser les émotions et les moments importants de votre journée.",
+  url: `${SITE_URL}${PAGE_PATH}`,
   provider: { "@id": `${SITE_URL}/#organization` },
+  areaServed: [{ "@type": "AdministrativeArea", name: "Landes" }],
 };
 
 export default function PhotographeMariageLandes() {
